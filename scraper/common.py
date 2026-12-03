@@ -7,7 +7,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 USER_AGENT = (
-    "free-food-finder/0.1 (+https://github.com/alexanderdarlington/free-food-finder; "
+    "free-food-finder/0.1 (+https://github.com/Darlcode101/free-food-finder; "
     "student project, contact via GitHub issues)"
 )
 

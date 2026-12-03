@@ -1,75 +1,94 @@
-"""Scraper for Fraser House Hub — a Lancaster coworking space that hosts
-town-based (non-university) talks and meetups. Same organisers, same
-"NETWORKING" category tag, but only some of these actually have food:
-speaker talks held on-site at Fraser House itself do (that perk usually
-only shows up in the cross-posted Meetup/LinkedIn/Instagram announcement,
-not this venue listing's own text — hence the probable-food heuristic
-rather than a confirmed match), while the off-site casual pub meetups
-(e.g. "Software Lancaster Meet up" at The Waterwitch) don't. `event_type`
-is therefore only populated for events whose `Location` is Fraser House
-itself, so the probable-food heuristic doesn't fire for the off-site ones.
+"""Scraper for Fraser House Hub, a Lancaster coworking space that hosts
+town-based (non-university) talks and meetups.
 
-The site runs on Nexudus (a coworking-space platform) rendered with
-Next.js. The event list is embedded server-side as JSON in a
-`__NEXT_DATA__` script tag, so no extra AJAX calls are needed.
+It reads the site's sitemap, which links every upcoming event with its name,
+date and time in the address:
+
+    .../events/view/<id>/<name>-mon-7th-dec-1800---2100
+
+The site's pages are an empty JavaScript app, and the API that fills them
+(fraserhouse.spaces.nexudus.com) disallows all robots, so don't use it.
+
+Only the speaker talks held at Fraser House itself ("Fraser House Talks X
+...") have food; the pub meetups run by the same community don't. So only
+those talks get an `event_type`, which is what the probable-food heuristic
+looks at.
 """
-import json
 import re
+from datetime import date, timedelta
 
 from .common import format_date_range, get_session, polite_get
 
-EVENTS_URL = "https://fraserhousehub.co.uk/events"
+SITEMAP_URL = "https://fraserhousehub.co.uk/sitemap.xml"
 
-_NEXT_DATA_RE = re.compile(
-    r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.DOTALL
+_LOC_RE = re.compile(r"<loc>\s*([^<]+?)\s*</loc>")
+_EVENT_RE = re.compile(r"/events/view/\d+/([a-z0-9-]+)/?$")
+_SLUG_RE = re.compile(
+    r"^(?P<name>.+?)-(?P<weekday>mon|tue|wed|thu|fri|sat|sun)[a-z]*"
+    r"-(?P<day>\d{1,2})(?:st|nd|rd|th)-(?P<month>[a-z]{3})[a-z]*"
+    r"(?:-+(?P<start>\d{4}))?(?:-+(?P<end>\d{4}))?$"
 )
+_MONTHS = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+_WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+
+
+def _event_date(weekday: str, day: int, month: str, today: date) -> date | None:
+    """The address has no year, so pick the one where the weekday fits."""
+    for year in (today.year, today.year + 1):
+        try:
+            candidate = date(year, _MONTHS.index(month) + 1, day)
+        except ValueError:
+            continue
+        if candidate >= today - timedelta(days=30) and candidate.weekday() == _WEEKDAYS.index(weekday):
+            return candidate
+    return None
+
+
+def parse_event(url: str, slug: str, today: date) -> dict:
+    match = _SLUG_RE.match(slug)
+    name = match["name"] if match else slug
+    when = match and _event_date(match["weekday"], int(match["day"]), match["month"], today)
+
+    start = end = ""
+    if when:
+        start, end = (
+            f"{when.isoformat()}T{t[:2]}:{t[2:]}:00" if t else ""
+            for t in (match["start"], match["end"])
+        )
+        start = start or when.isoformat()
+
+    on_site_talk = name.startswith("fraser-house-talks")
+    return {
+        "source": "fraserhousehub.co.uk",
+        "title": name.replace("-", " ").title(),
+        "description": "",
+        "location": "Fraser House" if on_site_talk else "",
+        # A date with no time would otherwise display as midnight.
+        "start_date": format_date_range(start, end) if "T" in start else (
+            when.strftime("%A %d %B %Y") if when else ""
+        ),
+        "start_date_iso": start,
+        "event_type": "Talk" if on_site_talk else "",
+        "is_paid": None,
+        "url": url,
+    }
 
 
 def fetch_events() -> list[dict]:
     session = get_session()
-    response = polite_get(session, EVENTS_URL)
+    response = polite_get(session, SITEMAP_URL)
 
-    match = _NEXT_DATA_RE.search(response.text)
-    if not match:
-        raise ValueError("no __NEXT_DATA__ script on the events page")
+    urls = _LOC_RE.findall(response.text)
+    if not any("/fraserhouse" in url for url in urls):
+        raise ValueError("sitemap no longer lists Fraser House pages")
 
-    data = json.loads(match.group(1))
-    try:
-        raw_events = data["props"]["mobxStore"]["eventsStore"]["eventsPage"]["CalendarEvents"]
-    except KeyError:
-        raise ValueError("__NEXT_DATA__ no longer has the CalendarEvents list")
-
+    today = date.today()
     events = []
-    for raw in raw_events:
-        categories = ", ".join(c.get("Title", "") for c in raw.get("EventCategories", []))
-        description = raw.get("ShortDescription") or _strip_html(raw.get("LongDescription", ""))
-        has_tickets = raw.get("HasTickets", False)
-        cheapest_price = raw.get("ChepeastPrice", 0) or 0
-        location = raw.get("Location") or ""
-        on_site = location.strip().lower() == "fraser house"
-
-        events.append(
-            {
-                "source": "fraserhousehub.co.uk",
-                "title": raw.get("Name", ""),
-                "description": description,
-                "location": location,
-                "start_date": format_date_range(raw.get("StartDate", ""), raw.get("EndDate", "")),
-                "start_date_iso": raw.get("StartDate", ""),
-                # Only feed categories to the probable-food heuristic for
-                # events actually held at Fraser House — off-site meetups
-                # under the same brand (e.g. the Waterwitch pub social)
-                # don't have food, even though they share the same tags.
-                "event_type": categories if on_site else "",
-                "is_paid": bool(has_tickets and cheapest_price > 0),
-                "url": raw.get("TicketsPage") or EVENTS_URL,
-                # Free events still use a (£0) ticket when numbers are capped.
-                "registration_required": bool(has_tickets),
-                "registration_url": (raw.get("TicketsPage") or "") if has_tickets else "",
-            }
-        )
+    for url in urls:
+        match = _EVENT_RE.search(url)
+        if not match:
+            continue
+        event = parse_event(url, match[1], today)
+        if not event["start_date_iso"] or event["start_date_iso"][:10] >= today.isoformat():
+            events.append(event)
     return events
-
-
-def _strip_html(text: str) -> str:
-    return re.sub(r"<[^>]+>", " ", text or "").strip()

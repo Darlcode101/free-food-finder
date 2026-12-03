@@ -23,17 +23,13 @@ yourself.
   times, venue and tickets. Events sold through Rubric (even £0 tickets)
   are marked sign-up required, with the ticket sale end as the deadline.
   Descriptions are cached across runs, so only new events cost a request.
-- [`scraper/fraserhouse.py`](scraper/fraserhouse.py) — pulls the JSON embedded
-  in `fraserhousehub.co.uk/events`, a Lancaster coworking space. Only its
-  on-site speaker talks (e.g. "Fraser House Talks X ...") actually have food
-  — the off-site casual pub meetups run by the same community (e.g.
-  "Software Lancaster Meet up" at The Waterwitch) share the same category
-  tags but don't, so the scraper only exposes event type to the classifier
-  when `Location` is Fraser House itself. On-site talks rarely say "free
-  pizza" in the venue listing text (that perk usually only shows up in the
-  cross-posted Meetup/LinkedIn/Instagram announcement) — they're caught by
-  the probable-food heuristic instead, via their "NETWORKING"/"EDUCATIONAL"
-  category tags.
+- [`scraper/fraserhouse.py`](scraper/fraserhouse.py) — reads the sitemap of
+  Fraser House, a Lancaster coworking space, which links each upcoming event
+  with its name, date and time in the address. (The pages themselves are an
+  empty JavaScript app, and the API behind them disallows robots.) Only the
+  on-site speaker talks ("Fraser House Talks X ...") actually have food, not
+  the pub meetups run by the same community, so only those talks are flagged,
+  as probable. A talk named any other way is listed but not flagged.
 - [`scraper/meetup.py`](scraper/meetup.py) — pulls the GraphQL data embedded
   in the "Software Lancaster Talks" Meetup group page. Unlike Fraser House's
   own listing, Meetup's event descriptions explicitly say "Free pizza and
@@ -75,7 +71,8 @@ yourself.
 - [`index.html`](index.html) — a static page that reads `data/results.json`:
   a month calendar (days with events get a dot, click one to filter the
   lists below to that day) plus separate "Confirmed" and "Probably has food"
-  sections. Hosted via GitHub Pages, deployed from `main` / root.
+  sections. The college WTF meals are folded into one collapsible group.
+  Scraped text is escaped before display. Hosted via GitHub Pages, deployed from `main` / root.
 - [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml) — runs the
   pipeline every 6 hours and commits updated results, so the Pages site
   stays fresh without you running anything manually.

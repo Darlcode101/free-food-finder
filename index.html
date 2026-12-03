@@ -146,6 +146,17 @@
     .register.closed { background: var(--border); color: var(--muted); }
     .deadline { color: var(--muted); font-size: 0.8rem; margin-left: 0.6rem; }
     .deadline.soon { color: var(--signup); font-weight: 600; }
+    .group { margin-bottom: 0.6rem; }
+    .group > summary {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.8rem 1.1rem;
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+    }
+    .group > summary:hover { border-color: var(--border-strong); }
+    .group > summary span { color: var(--muted); font-size: 0.82rem; font-weight: 400; margin-left: 0.4rem; }
     .empty-state { color: var(--muted); font-size: 0.9rem; padding: 0.5rem 0; }
   </style>
 </head>
@@ -178,6 +189,13 @@
     let probable = [];
     let calendarMonth = new Date();
     let selectedDate = null;
+    let wtfOpen = false;
+
+    // Everything shown on a card is scraped from other people's sites, so it
+    // must never be inserted as HTML, and links must be ordinary web links.
+    const esc = value => String(value ?? '').replace(/[&<>"']/g,
+      c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeUrl = url => /^https?:\/\//i.test(url || '') ? esc(url) : '#';
 
     function dayKey(date) {
       // Avoid toISOString() here: it converts to UTC, which can shift the
@@ -261,7 +279,7 @@
     }
 
     function registerActions(e) {
-      const href = e.registration_url || e.url;
+      const href = safeUrl(e.registration_url || e.url);
       let deadline = parseDeadline(e.registration_deadline);
       // Organisers sometimes leave sales open past the event itself (one
       // Eventbrite lecture has ticket sales ending a year after it), so
@@ -293,7 +311,7 @@
 
     function eventCard(e, tagClass, tagLabel) {
       const reasons = e.probable_reasons && e.probable_reasons.length
-        ? `<div class="why">Why: ${e.probable_reasons.join('; ')}</div>`
+        ? `<div class="why">Why: ${esc(e.probable_reasons.join('; '))}</div>`
         : '';
       // Many "free" events cap numbers and turn away anyone who didn't
       // sign up, so make that impossible to miss and link straight to the form.
@@ -304,9 +322,9 @@
       return `
         <div class="event">
           <span class="tag ${tagClass}">${tagLabel}</span>${signupTag}
-          <h3><a href="${e.url}" target="_blank" rel="noopener">${e.title}</a></h3>
-          <div class="meta">${e.group_name ? e.group_name + ' · ' : ''}${e.start_date || ''}${e.location ? ' · ' + e.location : ''}</div>
-          <div class="desc">${e.description ? e.description.slice(0, 200) : ''}</div>
+          <h3><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+          <div class="meta">${esc([e.group_name, e.start_date, e.location].filter(Boolean).join(' · '))}</div>
+          <div class="desc">${esc((e.description || '').slice(0, 200))}</div>
           ${reasons}
           ${registerButton}
         </div>
@@ -319,9 +337,25 @@
         ? list.filter(e => e.start_date_iso && e.start_date_iso.slice(0, 10) === selectedDate)
         : list;
 
+      const cards = events => events.map(e => eventCard(e, tagClass, tagLabel)).join('');
+      // The weekly college meals would swamp the list, so fold them into one
+      // group. Picking a day already narrows it down, so show cards then.
+      const isWtf = e => e.source === 'lancaster.ac.uk/colleges';
+      const wtf = selectedDate ? [] : filtered.filter(isWtf);
+      const rest = selectedDate ? filtered : filtered.filter(e => !isWtf(e));
+      const group = wtf.length
+        ? `<details class="group"${wtfOpen ? ' open' : ''}>
+             <summary>Where's the Food? <span>${wtf.length} college meals · next: ${esc(wtf[0].start_date)}</span></summary>
+             ${cards(wtf)}
+           </details>`
+        : '';
+
       container.innerHTML = filtered.length
-        ? filtered.map(e => eventCard(e, tagClass, tagLabel)).join('')
+        ? group + cards(rest)
         : `<p class="empty-state">${emptyText}</p>`;
+
+      const details = container.querySelector('details');
+      if (details) details.ontoggle = () => { wtfOpen = details.open; };
     }
 
     function renderEvents() {
