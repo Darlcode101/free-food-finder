@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:30:25.172036+00:00",
+  "generated_at": "2026-12-03T14:27:29.124673+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -459,6 +459,22 @@
     },
     {
       "source": "lusu.co.uk",
+      "title": "Lionesses Payment",
+      "group_name": "Rugby Union - Women",
+      "description": "",
+      "location": "",
+      "start_date": "Sunday 06 December 2026, 12:40pm",
+      "start_date_iso": "2026-12-06T12:40:00",
+      "event_type": "Sport/Competition",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=96747",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
       "title": "Chess Sunday Socials in Town",
       "group_name": "Chess",
       "description": "Chess Society does a weekly Sunday social from 1-3pm in Jailors Barrel, in town. This is in collaboration with the chess club in town that play in the bridges club. This means its a great chance to play more experienced and different players (sometimes the CEO of the ECF is even there). It's extremely casual and a chance to grab a drink too if you want one. We recommend members of all strengths join us in going.",
@@ -583,22 +599,6 @@
       "event_type": "Ball/Dinner/Gala",
       "is_paid": true,
       "url": "https://campus.hellorubric.com/?eid=95716",
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lusu.co.uk",
-      "title": "JLAP x Take2Cinema ",
-      "group_name": "Lancaster University Junior Lawyers Against Poverty",
-      "description": "",
-      "location": "",
-      "start_date": "Monday 07 December 2026, 7:15pm",
-      "start_date_iso": "2026-12-07T19:15:00",
-      "event_type": "Party/BBQ/Social",
-      "is_paid": true,
-      "url": "https://campus.hellorubric.com/?eid=96388",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3463,7 +3463,7 @@
       "source": "lancaster.ac.uk",
       "title": "CWD Research Seminar: General Eduard Dietl: The Hero of Narvik or the Nazi General?",
       "description": "CWD Research Seminar - Col. Prof. Winfried Heinemann: General Eduard Dietl: The Hero of Narvik or the Nazi General?",
-      "location": "Cavendish Colloquium, Faraday Building",
+      "location": "Campus - room tbc",
       "start_date": "Thursday 25 February 2027, 5:00pm to 6:30pm",
       "start_date_iso": "2027-02-25T17:00:57+00:00",
       "event_type": "Talk / Public Lecture",
@@ -4780,60 +4780,20 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "WILD is turning 3: Mon 19th Oct @18.00-19.30",
-      "description": "Join WILD as it celebrates is 3rd birthday and relaunch.   As part of the event, Dr Joanna Taylor will lead a thought-provoking workshop exploring bewilderment and the value of uncertainty. In a world where smartphones and AI can give us instant answers, we have fewer opportunities to sit with not knowing. Yet uncertainty is also where creativity, surprise and new ideas can thrive. Taking inspiration from historic women\u2019s writing, Joanna will guide us through a series of simple prompts and activities designed to help us explore uncertainty in a safe, supportive and creative way.   Open to women and non-binary people working in digital, creative, marketing, tech or business around Lancaster  More information and sign up at the link.",
-      "location": "Fraser House",
-      "start_date": "Monday 19 October 2026, 6:00pm to 7:30pm",
-      "start_date_iso": "2026-10-19T18:00:00",
-      "event_type": "NETWORKING, EDUCATIONAL",
-      "is_paid": false,
-      "url": "https://www.eventbrite.com/e/wild-relaunch-celebrating-3-years-of-women-in-lancaster-digital-tickets-1995907173083?utm_source=substack&utm_medium=email",
-      "registration_required": false,
-      "registration_url": "",
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": true,
-      "probable_reasons": [
-        "event type 'NETWORKING, EDUCATIONAL' often includes refreshments"
-      ]
-    },
-    {
-      "source": "fraserhousehub.co.uk",
-      "title": "Software Lancaster Meet up: The Waterwitch Weds 21st Oct @18.00",
-      "description": "We're a community of software / tech professionals and enthusiasts who usually meet twice a month in a pub to chat casually about software engineering, great beers, and pretty much anything else.\n\nLink to follow.",
-      "location": "The Waterwitch Pub, Lancaster",
-      "start_date": "Wednesday 21 October 2026, 6:00pm to 9:00pm",
-      "start_date_iso": "2026-10-21T18:00:00",
+      "title": "Software Lancaster Meet Up The Waterwitch",
+      "description": "",
+      "location": "",
+      "start_date": "Monday 07 December 2026, 6:00pm to 9:00pm",
+      "start_date_iso": "2026-12-07T18:00:00",
       "event_type": "",
-      "is_paid": false,
-      "url": "https://www.meetup.com/software-lancaster/events/316454320/?eventOrigin=group_events_list",
-      "registration_required": false,
-      "registration_url": "",
+      "is_paid": null,
+      "url": "https://fraserhousehub.co.uk/fraserhouse/events/view/1415824679/software-lancaster-meet-up-the-waterwitch-mon-7th-dec-1800---2100",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
       "probable_reasons": []
-    },
-    {
-      "source": "fraserhousehub.co.uk",
-      "title": "Fraser House Talks X Patrick Lawton: Thurs 22nd Oct @12.30 - 13.00",
-      "description": "Details to follow on Patrick's talk    \ud83d\udcc5 Thursday 22nd\u00a0Oct   \ud83d\udd67 12.30 - 13.00   \ud83d\udccd Lecture Theatre, Fraser House Hub    All welcome, no sign up necessary. \u00a0Even better, bring your laptop, trial our space for the day and catch the talk.    See you here soon.",
-      "location": "Fraser House",
-      "start_date": "Thursday 22 October 2026, 12:30pm to 1:00pm",
-      "start_date_iso": "2026-10-22T12:30:00",
-      "event_type": "NETWORKING, EDUCATIONAL",
-      "is_paid": false,
-      "url": "https://fraserhousehub.co.uk/events",
-      "registration_required": false,
-      "registration_url": "",
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": true,
-      "probable_reasons": [
-        "event type 'NETWORKING, EDUCATIONAL' often includes refreshments"
-      ]
     }
   ],
   "free_food_count": 30,
-  "probable_free_food_count": 12
+  "probable_free_food_count": 10
 }
