@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:15:33.046059+00:00",
+  "generated_at": "2026-12-03T11:30:25.172036+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -225,6 +225,22 @@
       "is_paid": false,
       "url": "https://campus.hellorubric.com/?eid=77302",
       "registration_required": false,
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "Friday Session top up payment ",
+      "group_name": "Rugby Union - Women",
+      "description": "",
+      "location": "",
+      "start_date": "Friday 04 December 2026, 5:30pm",
+      "start_date_iso": "2026-12-04T17:30:00",
+      "event_type": "Sport/Competition",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=96744",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2197,6 +2213,12 @@
       "is_paid": false,
       "registration_required": false,
       "url": "https://www.lancaster.ac.uk/events/peter-fillingham-fruit-salad",
+      "tags": [
+        "Art Exhibition",
+        "Arts",
+        "Exhibition",
+        "Fine Art"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2213,6 +2235,10 @@
       "is_paid": false,
       "registration_required": false,
       "url": "https://www.lancaster.ac.uk/events/disability-history-month",
+      "tags": [
+        "Equality, Diversity and Inclusion",
+        "Wellness"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2231,6 +2257,9 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/a-fireside-chat-behind-the-scenes-of-coca-colas-global-christmas-campaign",
+      "tags": [
+        "fireside chat"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2253,6 +2282,11 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/sean-shibe-echoes-and-reinventions-2026-12-03-19-30",
+      "tags": [
+        "Arts",
+        "Drama Theatre and Performance",
+        "Music"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2269,6 +2303,27 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/tai-chi-2026-12-04-13-00",
+      "tags": [
+        "Chinese",
+        "Chinese Culture",
+        "Chinese Language & Culture",
+        "chinese-culture",
+        "chinese-wellbeing",
+        "Community",
+        "community and culture",
+        "community-and-culture",
+        "Confucius Institute",
+        "confucius-institute",
+        "culture",
+        "Department of Languages and Cultures",
+        "department-of-languages-and-cultures",
+        "health-and-wellbeing",
+        "lancaster-university-confucius-institute",
+        "staff-wellbeing",
+        "student-wellbeing",
+        "taichi",
+        "wellbeing"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2285,6 +2340,11 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/maja-bugge-homelands",
+      "tags": [
+        "Arts",
+        "Drama Theatre and Performance",
+        "Music"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2301,6 +2361,13 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/festive-hyrox-social",
+      "tags": [
+        "Christmas",
+        "hyrox",
+        "Social",
+        "Sport",
+        "sport-lancaster"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2317,6 +2384,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-28-november-2026-1100-2026-11-28-11-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2333,6 +2407,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-5-december-2026-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2349,6 +2430,13 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/lancaster-university-santa-dash-2026-2026-12-06-11-00",
+      "tags": [
+        "Christmas",
+        "Christmas event",
+        "Sport",
+        "Sport Lancaster",
+        "sport-lancaster"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2365,6 +2453,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/msc-in-forensic-linguistics-speech-science-fliss-meet-the-team-2026",
+      "tags": [
+        "English Language and Linguistics",
+        "forensic linguistics",
+        "forensic speech science",
+        "Postgraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2385,6 +2479,13 @@
       "is_paid": false,
       "registration_required": false,
       "url": "https://www.lancaster.ac.uk/events/chanting-the-chinese-classics-2026-11-30-12-00-2",
+      "tags": [
+        "Chinese Culture",
+        "Chinese Language & Culture",
+        "Confucius Institute",
+        "confucius-institute",
+        "Lancaster University Confucius Institute"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2403,6 +2504,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-12-08-10-00",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2419,6 +2526,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-masters-degree-at-linguistics-and-english-language-discipline-2026-12-08-10-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticspgt"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2435,6 +2547,27 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/tai-chi-2026-12-09-13-30",
+      "tags": [
+        "Chinese",
+        "Chinese Culture",
+        "Chinese Language & Culture",
+        "chinese-culture",
+        "chinese-wellbeing",
+        "Community",
+        "community and culture",
+        "community-and-culture",
+        "Confucius Institute",
+        "confucius-institute",
+        "culture",
+        "Department of Languages and Cultures",
+        "department-of-languages-and-cultures",
+        "health-and-wellbeing",
+        "lancaster-university-confucius-institute",
+        "staff-wellbeing",
+        "student-wellbeing",
+        "taichi",
+        "wellbeing"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2451,6 +2584,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/techfirst-scholarship-launch-event-9-december-2026",
+      "tags": [
+        "Arts",
+        "Biomedical Science/Biomedicine",
+        "Computing and Communications",
+        "Physics",
+        "Science"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2471,6 +2611,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-2-december-2026-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2487,6 +2634,27 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/tai-chi-2026-12-11-13-00",
+      "tags": [
+        "Chinese",
+        "Chinese Culture",
+        "Chinese Language & Culture",
+        "chinese-culture",
+        "chinese-wellbeing",
+        "Community",
+        "community and culture",
+        "community-and-culture",
+        "Confucius Institute",
+        "confucius-institute",
+        "culture",
+        "Department of Languages and Cultures",
+        "department-of-languages-and-cultures",
+        "health-and-wellbeing",
+        "lancaster-university-confucius-institute",
+        "staff-wellbeing",
+        "student-wellbeing",
+        "taichi",
+        "wellbeing"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2503,6 +2671,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-5-december-2026-1100-2026-12-05-11-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2519,6 +2694,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-12-december-2026-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2535,6 +2717,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/taster-session-how-do-leaders-learn-how-to-lead",
+      "tags": [
+        "Management",
+        "online-event",
+        "PG Open Day",
+        "pgonlinemasterclassseries",
+        "webinar"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2551,6 +2740,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/live-stream-campus-and-city-tour-17-november-1200-2026-11-17-12-00",
+      "tags": [
+        "city tours",
+        "live-stream-campus-tour",
+        "offer-holder",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2567,6 +2763,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-education-and-social-justice-discovery-webinar-2026-11-30-14-00",
+      "tags": [
+        "Education Research",
+        "ESJ",
+        "phd study",
+        "social justice"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2583,6 +2785,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-16-december-2026-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2599,6 +2808,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-12-december-2026-1100-2026-12-12-11-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2615,6 +2831,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-19-december-2026-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2631,6 +2854,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-6-january-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2647,6 +2877,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-6-january-2027-1600-2027-01-06-16-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2663,6 +2900,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-9-january-2027-1300",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2679,6 +2923,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2695,6 +2945,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-13-january-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2711,6 +2968,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-9-january-2027-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2727,6 +2991,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-16-january-2027-1300",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2743,6 +3014,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/cities-at-the-centre-yet-still-at-the-legal-margins-the-local-turn-in-just-transition-international-climate-law",
+      "tags": [
+        "Cities",
+        "International Climate Law",
+        "Law",
+        "Pentland Centre for Sustainability in Business",
+        "sustainable-cities-and-communities"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2763,6 +3041,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/live-stream-campus-and-city-tour-19-january-1200",
+      "tags": [
+        "city tours",
+        "live-stream-campus-tour",
+        "offer-holder",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2779,6 +3064,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-20-january-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2795,6 +3087,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-16-january-2027-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2811,6 +3110,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-20-february-2027-1300",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2827,6 +3133,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-27-january-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2843,6 +3156,9 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/lums-inaugural-lecture-professor-jonathan-ivy",
+      "tags": [
+        "Inaugural lecture"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -2864,6 +3180,10 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/the-business-briefing-procurement-law",
+      "tags": [
+        "business-briefing",
+        "entrepreneurs-in-residence"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2880,6 +3200,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-3-february-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2896,6 +3223,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/postgraduate-open-day-2027-02-06-10-00",
+      "tags": [
+        "Open Day",
+        "PG Open Day",
+        "Postgraduate",
+        "Postgraduate study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2912,6 +3245,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00-2",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2928,6 +3267,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-10-february-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2944,6 +3290,13 @@
       "is_paid": true,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/national-pool-lifeguard-qualification-nplq-february-2027",
+      "tags": [
+        "Course",
+        "lifeguard",
+        "national pool lifeguard qualification",
+        "sports centre",
+        "swimming"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2960,6 +3313,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-17-february-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2976,6 +3336,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-20-february-2027-1100",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2992,6 +3359,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-6-march-2027-1300",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3008,6 +3382,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-undergraduate-degree-in-social-work-2026-11-24-10-00",
+      "tags": [
+        "FHASS",
+        "Social Work",
+        "socialworkug"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3024,6 +3403,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-undergraduate-degree-in-criminology-2026-11-24-10-00",
+      "tags": [
+        "Criminology",
+        "criminologyug",
+        "FHASS"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3040,6 +3424,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-ug-degree-in-linguistics-english-language-language-sciences",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticsug",
+        "ug",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3056,6 +3447,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-24-february-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3065,13 +3463,20 @@
       "source": "lancaster.ac.uk",
       "title": "CWD Research Seminar: General Eduard Dietl: The Hero of Narvik or the Nazi General?",
       "description": "CWD Research Seminar - Col. Prof. Winfried Heinemann: General Eduard Dietl: The Hero of Narvik or the Nazi General?",
-      "location": "Campus - room tbc",
+      "location": "Cavendish Colloquium, Faraday Building",
       "start_date": "Thursday 25 February 2027, 5:00pm to 6:30pm",
       "start_date_iso": "2027-02-25T17:00:57+00:00",
       "event_type": "Talk / Public Lecture",
       "is_paid": false,
       "registration_required": false,
       "url": "https://www.lancaster.ac.uk/events/cwd-research-seminar-general-eduard-dietl-the-hero-of-narvik-or-the-nazi-general",
+      "tags": [
+        "History",
+        "Politics and International Relations",
+        "Research",
+        "Seminar",
+        "Talk"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -3090,6 +3495,7 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/undergraduate-research-conference-2027",
+      "tags": [],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -3110,6 +3516,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-3-march-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3126,6 +3539,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-20-february-2027-1100-2027-02-20-11-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3142,6 +3562,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-27-march-2027-1300",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3158,6 +3585,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-doctorate-degree-at-linguistics-and-english-language-discipline-2027-03-09-17-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticspgr"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3174,6 +3606,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-masters-degree-at-linguistics-and-english-language-discipline-2027-03-09-17-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticspg",
+        "linguisticspgt"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3190,6 +3628,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-10-march-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3206,6 +3651,9 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/lums-inaugural-lecture-professor-joe-deville",
+      "tags": [
+        "Inaugural lecture"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
@@ -3227,6 +3675,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-17-march-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3243,6 +3698,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-17-march-2027-1600-2027-03-17-16-00",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3259,6 +3721,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/on-campus-tour-24-march-2027-1600",
+      "tags": [
+        "Campus Tour",
+        "offer-holder",
+        "on-campus-tours",
+        "Postgraduate",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3275,6 +3744,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00-4",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3291,6 +3766,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/biosciences-taster-lecture",
+      "tags": [
+        "applicant webinar",
+        "Biosciences",
+        "taster session",
+        "webinar"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3307,6 +3788,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-undergraduate-degree-in-social-work-2026-11-24-10-00-2",
+      "tags": [
+        "FHASS",
+        "Social Work",
+        "socialworkug"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3323,6 +3809,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-undergraduate-degree-in-criminology-2026-11-24-10-00-2",
+      "tags": [
+        "Criminology",
+        "criminologyug",
+        "FHASS"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3339,6 +3830,13 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-an-ug-degree-in-linguistics-english-language-language-sciences-2026-11-24-10-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticsug",
+        "ug",
+        "Undergraduate"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3355,6 +3853,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00-5",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3371,6 +3875,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00-6",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3387,6 +3897,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-11-02-13-00-7",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3403,6 +3919,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-doctorate-degree-at-linguistics-and-english-language-discipline-2027-07-20-10-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticspgr"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3419,6 +3940,12 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-doctorate-degree-at-social-work-discipline-2026-11-17-10-00",
+      "tags": [
+        "FHASS",
+        "Social Work",
+        "socialworkpg",
+        "socialworkpgr"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3435,6 +3962,11 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/study-for-a-masters-degree-at-linguistics-and-english-language-discipline-2027-07-20-10-00",
+      "tags": [
+        "FHASS",
+        "Linguistics",
+        "linguisticspgt"
+      ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3451,8 +3983,798 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2027-08-13-12-00",
+      "tags": [
+        "Distance Learning",
+        "Educational Research",
+        "HEREE",
+        "phd study"
+      ],
       "free_food": false,
       "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "COM - County Bar Area 2",
+      "start_date": "Friday 4 December 2026, 5:00pm to 6:00pm",
+      "start_date_iso": "2026-12-04T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-09-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Lonsdale Bar",
+      "start_date": "Monday 7 December 2026, 12:30pm to 1:30pm",
+      "start_date_iso": "2026-12-07T12:30:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-06-13-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Furness Foyer",
+      "start_date": "Tuesday 8 December 2026, 5:00pm to 6:00pm",
+      "start_date_iso": "2026-12-08T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-02-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Pendle Bar",
+      "start_date": "Tuesday 19 January 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-01-19T12:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-20-09-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Lonsdale Bar",
+      "start_date": "Friday 22 January 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-01-22T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-12-07-12-30",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Grizedale Bar",
+      "start_date": "Monday 25 January 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-01-25T12:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-18-17-00-2",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event.",
+      "location": "Graduate College Community Kitchen, A Floor, House 11",
+      "start_date": "Thursday 28 January 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-01-28T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-25-09-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Furness Foyer",
+      "start_date": "Monday 1 February 2027, 9:00am to 10:00am",
+      "start_date_iso": "2027-02-01T09:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-12-08-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Fylde Common Room",
+      "start_date": "Thursday 4 February 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-02-04T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-24-13-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "COM - County Bar Area 2",
+      "start_date": "Wednesday 10 February 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-02-10T12:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-12-04-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "BLM - Bowland Junior Common Room",
+      "start_date": "Friday 12 February 2027, 9:30am to 10:30am",
+      "start_date_iso": "2027-02-12T09:30:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-12-02-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Pendle Bar",
+      "start_date": "Monday 15 February 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-02-15T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-01-19-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Lonsdale Bar",
+      "start_date": "Wednesday 17 February 2027, 9:00am to 10:00am",
+      "start_date_iso": "2027-02-17T09:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-01-22-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Grizedale Bar",
+      "start_date": "Tuesday 23 February 2027, 12:30pm to 1:30pm",
+      "start_date_iso": "2027-02-23T12:30:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-18-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "BLM - Bowland Junior Common Room",
+      "start_date": "Friday 26 February 2027, 4:00pm to 5:00pm",
+      "start_date_iso": "2027-02-26T16:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-12-09-30",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event.",
+      "location": "Graduate College Community Kitchen, A Floor, House 11",
+      "start_date": "Monday 1 March 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-03-01T12:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-01-28-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Fylde Common Room",
+      "start_date": "Thursday 4 March 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-03-04T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-04-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Furness Foyer",
+      "start_date": "Monday 8 March 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-03-08T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-01-09-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Barker House Farm",
+      "start_date": "Thursday 11 March 2027, 12:30pm to 1:30pm",
+      "start_date_iso": "2027-03-11T12:30:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2026-11-13-12-30",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "The Marketplace @ County College",
+      "start_date": "Tuesday 16 March 2027, 9:00am to 10:00am",
+      "start_date_iso": "2027-03-16T09:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-04-27-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": [],
+      "registration_url": "",
+      "registration_deadline": ""
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Barker House Farm",
+      "start_date": "Wednesday 17 March 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-03-17T17:00:08+00:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-11-12-30",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "BLM - Bowland Junior Common Room",
+      "start_date": "Monday 19 April 2027, 12:30pm to 1:30pm",
+      "start_date_iso": "2027-04-19T12:30:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-26-16-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Pendle Bar",
+      "start_date": "Thursday 22 April 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-04-22T17:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-15-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "COM - County Bar Area 2",
+      "start_date": "Tuesday 27 April 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-04-27T12:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-10-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Lonsdale Bar",
+      "start_date": "Friday 30 April 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-04-30T17:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-17-09-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Grizedale Bar",
+      "start_date": "Tuesday 4 May 2027, 5:00pm to 6:00pm",
+      "start_date_iso": "2027-05-04T17:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-02-23-12-30",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event.",
+      "location": "Graduate College Community Kitchen, A Floor, House 11",
+      "start_date": "Wednesday 5 May 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-05-05T12:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-01-12-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Barker House Farm",
+      "start_date": "Monday 10 May 2027, 9:00am to 10:00am",
+      "start_date_iso": "2027-05-10T09:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-16-09-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": [],
+      "registration_url": "",
+      "registration_deadline": ""
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Furness Foyer",
+      "start_date": "Thursday 13 May 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-05-13T12:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-08-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk/colleges",
+      "title": "Colleges | Where's the Food? ",
+      "description": "Come and enjoy a free meal on the Colleges at this WTF? event",
+      "location": "Fylde Common Room",
+      "start_date": "Friday 21 May 2027, 12:00pm to 1:00pm",
+      "start_date_iso": "2027-05-21T12:00:08+01:00",
+      "event_type": "Social Event",
+      "is_paid": false,
+      "registration_required": false,
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-04-17-00",
+      "tags": [
+        "9 College event",
+        "All Postgraduates",
+        "All Undergraduates",
+        "free food",
+        "wtf-wheres-the-food"
+      ],
+      "free_food": true,
+      "matched_phrases": [
+        "free meal",
+        "Food?  Come and enjoy a free"
+      ],
       "probable_free_food": false,
       "probable_reasons": []
     },
@@ -3512,6 +4834,6 @@
       ]
     }
   ],
-  "free_food_count": 0,
+  "free_food_count": 30,
   "probable_free_food_count": 12
 }
