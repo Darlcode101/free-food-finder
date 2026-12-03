@@ -353,7 +353,12 @@
 
         // Soonest first, so a weekly series doesn't bury (or hide behind)
         // other sources' events just because of scrape order.
+        // Anything that already started (long-running, or stale results kept
+        // for a broken source) goes after the upcoming events.
+        const today = dayKey(new Date());
+        const started = e => (e.start_date_iso || '9999').slice(0, 10) < today;
         const byDate = [...data.events].sort((a, b) =>
+          started(a) - started(b) ||
           (a.start_date_iso || '9999').localeCompare(b.start_date_iso || '9999'));
         confirmed = byDate.filter(e => e.free_food);
         probable = byDate.filter(e => e.probable_free_food);
