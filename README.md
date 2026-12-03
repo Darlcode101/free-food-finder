@@ -11,6 +11,10 @@ yourself.
 
 - [`scraper/university.py`](scraper/university.py) — pulls the JSON event
   feed embedded in `lancaster.ac.uk/events/`.
+- [`scraper/colleges.py`](scraper/colleges.py) — the colleges' weekly
+  "Where's the Food?" (WTF?) free meals. They aren't in the central
+  university feed, only on the college events pages, which all list the
+  same ones, so it reads Bowland's (County's as a fallback).
 - [`scraper/lusu.py`](scraper/lusu.py) — society, college and Students'
   Union events. LUSU's site (`lusu.co.uk`, Squarespace) embeds them from
   Rubric (`campus.hellorubric.com`), so this calls the same Rubric API the

@@ -1,4 +1,4 @@
-"""Scrape LUSU, Lancaster University, Fraser House Hub, and Meetup events, flag free-food ones, write data/results.json."""
+"""Scrape LUSU, Lancaster University, college, Fraser House Hub, and Meetup events, flag free-food ones, write data/results.json."""
 import json
 import sys
 from datetime import datetime, timezone
@@ -7,18 +7,19 @@ from pathlib import Path
 import requests
 
 from classifier.rules import is_free_food, is_probable_free_food
-from scraper import booking, fraserhouse, lusu, meetup, university
+from scraper import booking, colleges, fraserhouse, lusu, meetup, university
 from scraper.common import get_session
 
 OUTPUT_PATH = Path(__file__).parent / "data" / "results.json"
 
 # Small calendars that can genuinely be empty for a while; their scrapers
 # raise if the page structure is missing, so an empty list here is real.
-MAY_BE_EMPTY = {"fraserhousehub.co.uk", "meetup.com"}
+MAY_BE_EMPTY = {"fraserhousehub.co.uk", "meetup.com", colleges.SOURCE}  # no WTFs over summer
 
 SOURCES = {
     "lusu.co.uk": lusu.fetch_events,
     "lancaster.ac.uk": university.fetch_events,
+    colleges.SOURCE: colleges.fetch_events,
     "fraserhousehub.co.uk": fraserhouse.fetch_events,
     "meetup.com": meetup.fetch_events,
 }
@@ -100,7 +101,7 @@ def add_registration_info(event: dict, session, previous_by_url: dict[str, dict]
     if not (event["free_food"] or event["probable_free_food"]):
         return
 
-    if event["source"] == "lancaster.ac.uk":
+    if event["source"] in ("lancaster.ac.uk", colleges.SOURCE):
         previous = previous_by_url.get(event["url"], {})
         # Results saved before deadlines were tracked lack the key entirely,
         # so those get refetched once rather than cached without a deadline.

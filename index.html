@@ -351,8 +351,12 @@
         document.getElementById('updated').textContent =
           `Last checked: ${new Date(data.generated_at).toLocaleString()} — ${data.free_food_count} confirmed, ${data.probable_free_food_count} probable`;
 
-        confirmed = data.events.filter(e => e.free_food);
-        probable = data.events.filter(e => e.probable_free_food);
+        // Soonest first, so a weekly series doesn't bury (or hide behind)
+        // other sources' events just because of scrape order.
+        const byDate = [...data.events].sort((a, b) =>
+          (a.start_date_iso || '9999').localeCompare(b.start_date_iso || '9999'));
+        confirmed = byDate.filter(e => e.free_food);
+        probable = byDate.filter(e => e.probable_free_food);
         renderCalendar();
         renderEvents();
       })

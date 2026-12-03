@@ -20,8 +20,12 @@ _ALL_EVENTS_RE = re.compile(r"allEvents\s*=\s*(\[.*?\]);", re.DOTALL)
 def fetch_events() -> list[dict]:
     session = get_session()
     response = polite_get(session, EVENTS_URL)
+    return parse_events(response.text, EVENTS_URL, "lancaster.ac.uk")
 
-    match = _ALL_EVENTS_RE.search(response.text)
+
+def parse_events(html: str, url_prefix: str, source: str) -> list[dict]:
+    """Read the `allEvents` JSON out of any lancaster.ac.uk events page."""
+    match = _ALL_EVENTS_RE.search(html)
     if not match:
         raise ValueError("no allEvents JSON on the events page")
 
@@ -32,7 +36,7 @@ def fetch_events() -> list[dict]:
         registration_type = raw.get("RegistrationType", "")
         events.append(
             {
-                "source": "lancaster.ac.uk",
+                "source": source,
                 "title": raw.get("Title", ""),
                 "description": raw.get("ShortDescription", ""),
                 "location": raw.get("Location", ""),
@@ -50,7 +54,8 @@ def fetch_events() -> list[dict]:
                     None if not registration_type
                     else "not required" not in registration_type.lower()
                 ),
-                "url": EVENTS_URL + raw.get("Slug", ""),
+                "url": url_prefix + raw.get("Slug", ""),
+                "tags": raw.get("Tags") or [],
             }
         )
     return events

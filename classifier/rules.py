@@ -7,7 +7,7 @@ using the same `is_free_food(text) -> (bool, float)` interface.
 """
 import re
 
-_FOOD_WORDS = r"(?:pizza|food|snacks?|drinks?|refreshments?|buffet|bbq|barbecue|breakfast|lunch|dinner|cake|donuts?|doughnuts?|pastries|sandwiches|catering)"
+_FOOD_WORDS = r"(?:pizza|food|meals?|snacks?|drinks?|refreshments?|buffet|bbq|barbecue|breakfast|lunch|dinner|cake|donuts?|doughnuts?|pastries|sandwiches|catering)"
 
 _POSITIVE_PATTERNS = [
     re.compile(rf"\bfree\b[^.]{{0,25}}\b{_FOOD_WORDS}\b", re.IGNORECASE),
