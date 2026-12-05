@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-05T05:59:25.125539+00:00",
+  "generated_at": "2026-12-05T15:27:51.592355+00:00",
   "events": [
+    {
+      "source": "lusu.co.uk",
+      "title": "Nottingham varsity 2026",
+      "group_name": "Ballroom Dancesport Society",
+      "description": "",
+      "location": "",
+      "start_date": "Saturday 05 December 2026, 8:30am",
+      "start_date_iso": "2026-12-05T08:30:00",
+      "event_type": "Show/Performance",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=97035",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
     {
       "source": "lusu.co.uk",
       "title": "Manchester Christmas Markets Trip \ud83c\udf84",
@@ -61,23 +77,6 @@
       "event_type": "Other",
       "is_paid": true,
       "url": "https://campus.hellorubric.com/?eid=91410",
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lusu.co.uk",
-      "title": "LUTTC Academy",
-      "group_name": "Table Tennis",
-      "description": "LUTTC Academy: This is our extra development sessions for those looking to improve and climb through the ranks :D. This session will focus more on drills as well as learning the basics. Spaces are very limited (its a much smaller space than the sports centre) so be sure to book your spot quickly.",
-      "location": "Barton Road Community Centre, Barton Road, Lancaster, UK",
-      "start_date": "Saturday 05 December 2026, 11:00am to 1:00pm",
-      "start_date_iso": "2026-12-05T11:00:00",
-      "event_type": "Sport/Competition",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=85835",
-      "registration_required": false,
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -2049,75 +2048,6 @@
       "probable_reasons": [
         "event type 'Meeting or Networking' often includes refreshments"
       ]
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "Festive HYROX Social",
-      "description": "Get into the festive spirit while getting your workout in with Sport Lancaster's Festive HYROX Social.",
-      "location": "University Sport Centre",
-      "start_date": "Saturday 5 December 2026, 9:30am to 10:30am",
-      "start_date_iso": "2026-12-05T09:30:03+00:00",
-      "event_type": "Sport",
-      "is_paid": true,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/festive-hyrox-social",
-      "tags": [
-        "Christmas",
-        "hyrox",
-        "Social",
-        "Sport",
-        "sport-lancaster"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "On Campus Tour - 5 December 2026, 11:00",
-      "description": "Your campus tour will last approximately 75 minutes. ",
-      "location": "Welcome Hub",
-      "start_date": "Saturday 5 December 2026, 11:00am to 12:15pm",
-      "start_date_iso": "2026-12-05T11:00:00+00:00",
-      "event_type": "Campus Tour",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/on-campus-tour-28-november-2026-1100-2026-11-28-11-00",
-      "tags": [
-        "Campus Tour",
-        "offer-holder",
-        "on-campus-tours",
-        "Postgraduate",
-        "Undergraduate"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "On Campus Tour - 5 December 2026, 13:00",
-      "description": "Your campus tour will last approximately 75 minutes. ",
-      "location": "Welcome Hub",
-      "start_date": "Saturday 5 December 2026, 1:00pm to 2:15pm",
-      "start_date_iso": "2026-12-05T13:00:00+00:00",
-      "event_type": "Campus Tour",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/on-campus-tour-5-december-2026-1100",
-      "tags": [
-        "Campus Tour",
-        "offer-holder",
-        "on-campus-tours",
-        "Postgraduate",
-        "Undergraduate"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
     },
     {
       "source": "lancaster.ac.uk",
