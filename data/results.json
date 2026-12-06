@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:15:21.521919+00:00",
+  "generated_at": "2026-12-06T23:55:31.710547+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -101,7 +101,7 @@
     },
     {
       "source": "lusu.co.uk",
-      "title": "Christmas paint and sip x grizedale bar",
+      "title": "Christmas postcard sip and paint x grizedale bar",
       "group_name": "Craft",
       "description": "",
       "location": "",
@@ -569,6 +569,22 @@
       "event_type": "Other",
       "is_paid": true,
       "url": "https://campus.hellorubric.com/?eid=84576",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "Christmas Bauble Decorating",
+      "group_name": "Women in STEM Society",
+      "description": "",
+      "location": "",
+      "start_date": "Thursday 10 December 2026, 6:30pm",
+      "start_date_iso": "2026-12-10T18:30:00",
+      "event_type": "Other",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=97160",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -3929,7 +3945,7 @@
       "event_type": "Social Event",
       "is_paid": false,
       "registration_required": false,
-      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-11-12-30",
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-17-17-00",
       "tags": [
         "9 College event",
         "All Postgraduates",
