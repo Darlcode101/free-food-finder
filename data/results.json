@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:16:46.370565+00:00",
+  "generated_at": "2026-12-08T17:40:14.029875+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -162,6 +162,26 @@
       "registration_required": true,
       "registration_url": "https://campus.hellorubric.com/?eid=97218",
       "registration_deadline": "2027-02-24T20:30:00",
+      "registration_status": "open",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "LUCC Wednesday Halton 09/12/2026",
+      "group_name": "Canoe",
+      "description": "Wednesday Halton Session \u2013 Beginners Join us for our Wednesday afternoon paddling session at Halton! This session is aimed at any members who want to get onto moving water, learn some river skills, and build confidence outside of the pool (You must have completed a swim test and deck test) . Whether you're taking your first steps into whitewater or just want to get some more experience on the river, it's a great opportunity to get involved and paddle with the club. \ud83d\udcc5 Plan for the session We'll meet at 12:00 to get organised, sort out kit and arrange transport before heading to Halton. We'll spend the afternoon paddling on the river, practising skills and getting comfortable on moving water. The session will be adapted to the group's experience and the river conditions. \ud83c\udf92 Please bring Swimwear A thermal layer to wear under your wetsuit \u2014 synthetic material only, no cotton Shoes that can get wet \u2014 old trainers are ideal. No Crocs or flip-flops! Spare clothes and a towel \u2014 bring warm clothes! Food and drink, especially if you haven't eaten since lunch. \ud83d\ude97 Transport We'll organise lifts from campus to Halton. Car groups and lift allocations will be released nearer the time, so keep an eye out for updates. \u26a0\ufe0f Cancellations Please give at least 24 hours' notice if you can no longer attend. Otherwise, you may still be required to contribute towards the fuel cost for the car you were assigned to. See you on the water! \ud83d\udef6",
+      "location": "Site of Halton railway station, Denny Beck Ln, Lancaster, UK",
+      "start_date": "Wednesday 09 December 2026, 12:00pm to 4:00pm",
+      "start_date_iso": "2026-12-09T12:00:00",
+      "event_type": "Other",
+      "is_paid": false,
+      "url": "https://campus.hellorubric.com/?eid=97276",
+      "registration_required": true,
+      "registration_url": "https://campus.hellorubric.com/?eid=97276",
+      "registration_deadline": "2026-12-09T20:00:00",
       "registration_status": "open",
       "free_food": false,
       "matched_phrases": [],
@@ -466,6 +486,22 @@
       "is_paid": false,
       "url": "https://campus.hellorubric.com/?eid=96863",
       "registration_required": false,
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "Hike to Threlkeld",
+      "group_name": "Hiking Club",
+      "description": "",
+      "location": "",
+      "start_date": "Saturday 12 December 2026, 8:00am",
+      "start_date_iso": "2026-12-12T08:00:00",
+      "event_type": "Other",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=93081",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -1735,49 +1771,6 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "PhD in Higher Education: Research, Evaluation and Enhancement Applicant Webinar.",
-      "description": "Interested in our online PhD in Higher Education: Research, Evaluation and Enhancement?",
-      "location": "Live Online",
-      "start_date": "Tuesday 8 December 2026, 10:00am to 11:00am",
-      "start_date_iso": "2026-12-08T10:00:39+00:00",
-      "event_type": "Webinar",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/phd-in-higher-education-research-evaluation-and-enhancement-applicant-webinar-2026-12-08-10-00",
-      "tags": [
-        "Distance Learning",
-        "Educational Research",
-        "HEREE",
-        "phd study"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "Discover Master's Degrees in Linguistics and English Language - Webinar ",
-      "description": "Explore campus-based MAs in Applied Linguistics and TESOL, Forensic Linguistics and Speech Science, and Language and Linguistics. Find out about online MAs in Corpus Linguistics and Language Testing.",
-      "location": "Live Online",
-      "start_date": "Tuesday 8 December 2026, 10:00am to 11:00am",
-      "start_date_iso": "2026-12-08T10:00:51+00:00",
-      "event_type": "Webinar",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/study-for-a-masters-degree-at-linguistics-and-english-language-discipline-2026-12-08-10-00",
-      "tags": [
-        "FHASS",
-        "Linguistics",
-        "linguisticspgt"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
       "title": "Tai Chi ",
       "description": "Wednesdays, 1.30-2.20pm, at Lancaster University Confucius Institute.\n",
       "location": "Lancaster University Confucius Institute (The Roundhouse)",
@@ -2697,7 +2690,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Undergraduate Student Accommodation at Lancaster University",
+      "title": "Undergraduate Student Accommodation at Lancaster University - Applicant Webinar",
       "description": "Lancaster University offers high-quality undergraduate student accommodation.",
       "location": "Online (Zoom)",
       "start_date": "Wednesday 24 February 2027, 12:30pm to 1:00pm",
@@ -2740,7 +2733,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Undergraduate Student Accommodation at Lancaster University",
+      "title": "Undergraduate Student Accommodation at Lancaster University - Applicant Webinar",
       "description": "Lancaster University offers high-quality undergraduate student accommodation.",
       "location": "Microsoft Teams ",
       "start_date": "Wednesday 24 February 2027, 5:00pm to 5:45pm",
@@ -2806,7 +2799,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Colleges and Community at Lancaster University ",
+      "title": "Colleges and Community at Lancaster University - Applicant Webinar",
       "description": "Lancaster is proud to be one of only a handful of UK universities to have a collegiate system. We have nine colleges in total, and every student belongs to a college, whether you live on campus or choose to commute. ",
       "location": "Online (Zoom)",
       "start_date": "Wednesday 3 March 2027, 12:30pm to 1:15pm",
@@ -2849,7 +2842,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Colleges and Community at Lancaster University ",
+      "title": "Colleges and Community at Lancaster University - Applicant Webinar",
       "description": "Lancaster is proud to be one of only a handful of UK universities to have a collegiate system. We have nine colleges in total, and every student belongs to a college, whether you live on campus or choose to commute. ",
       "location": "Microsoft Teams ",
       "start_date": "Wednesday 3 March 2027, 5:00pm to 5:45pm",
@@ -3028,7 +3021,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Careers and Employability Support at Lancaster University",
+      "title": "Careers and Employability Support at Lancaster University - Applicant Webinar",
       "description": "Say hello to your future and join this webinar to learn more about the careers and employability support available to Lancaster University students.",
       "location": "Online (Zoom)",
       "start_date": "Wednesday 24 March 2027, 12:30pm to 1:00pm",
@@ -3071,7 +3064,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Careers and Employability Support at Lancaster University",
+      "title": "Careers and Employability Support at Lancaster University - Applicant Webinar",
       "description": "Say hello to your future and join this webinar to learn more about the careers and employability support available to Lancaster University students.",
       "location": "Microsoft Teams ",
       "start_date": "Wednesday 24 March 2027, 5:00pm to 5:45pm",
@@ -3158,7 +3151,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Live Stream Campus and City Tour - 21st April 2027",
+      "title": "Live Stream Campus and City Tour - 21st April 2027 - Applicant Webinar",
       "description": "The campus and city tour will last approximately 1 hour.",
       "location": "Microsoft Teams ",
       "start_date": "Wednesday 21 April 2027, 12:30pm to 1:30pm",
@@ -3168,11 +3161,7 @@
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/live-stream-campus-and-city-tour-21st-april-2027",
       "tags": [
-        "city tours",
-        "live-stream-campus-tour",
-        "offer-holder-webinar",
-        "Postgraduate",
-        "Undergraduate"
+        "offer-holder-webinar"
       ],
       "free_food": false,
       "matched_phrases": [],
@@ -3181,7 +3170,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Live Stream Campus and City Tour - 21st April 2027",
+      "title": "Live Stream Campus and City Tour - 21st April 2027 - Applicant Webinar",
       "description": "The campus and city tour will last approximately 1 hour.",
       "location": "Microsoft Teams ",
       "start_date": "Wednesday 21 April 2027, 5:00pm to 6:00pm",
@@ -3191,11 +3180,7 @@
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/live-stream-campus-and-city-tour-21st-april-2027-2027-04-21-17-00",
       "tags": [
-        "city tours",
-        "live-stream-campus-tour",
-        "offer-holder-webinar",
-        "Postgraduate",
-        "Undergraduate"
+        "offer-holder-webinar"
       ],
       "free_food": false,
       "matched_phrases": [],
@@ -3291,7 +3276,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Why I Chose Lancaster",
+      "title": "Why I Chose Lancaster - Applicant Webinar",
       "description": "Join current students as they share their journeys to Lancaster \u2013 why they chose to apply, how they settled in and their experiences of student life at Lancaster.",
       "location": "Online (Zoom)",
       "start_date": "Thursday 27 May 2027, 12:30pm to 1:15pm",
@@ -3311,7 +3296,7 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "My Offer - Why I Chose Lancaster",
+      "title": "Why I Chose Lancaster - Applicant Webinar",
       "description": "Join current students as they share their journeys to Lancaster \u2013 why they chose to apply, how they settled in and their experiences of student life at Lancaster.",
       "location": "Microsoft Teams ",
       "start_date": "Thursday 27 May 2027, 5:00pm to 5:45pm",
