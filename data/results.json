@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:14:08.132939+00:00",
+  "generated_at": "2026-12-09T19:58:02.350772+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -1644,90 +1644,30 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "Tai Chi ",
-      "description": "Wednesdays, 1.30-2.20pm, at Lancaster University Confucius Institute.\n",
-      "location": "Lancaster University Confucius Institute (The Roundhouse)",
-      "start_date": "Wednesday 9 December 2026, 1:30pm to 2:20pm",
-      "start_date_iso": "2026-12-09T13:30:00+00:00",
-      "event_type": "Sport",
-      "is_paid": true,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/tai-chi-2026-12-09-13-30",
-      "tags": [
-        "Chinese",
-        "Chinese Culture",
-        "Chinese Language & Culture",
-        "chinese-culture",
-        "chinese-wellbeing",
-        "Community",
-        "community and culture",
-        "community-and-culture",
-        "Confucius Institute",
-        "confucius-institute",
-        "culture",
-        "Department of Languages and Cultures",
-        "department-of-languages-and-cultures",
-        "health-and-wellbeing",
-        "lancaster-university-confucius-institute",
-        "staff-wellbeing",
-        "student-wellbeing",
-        "taichi",
-        "wellbeing"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "TechFirst Scholarship launch event, 9 December 2026",
-      "description": "TechFirst is the government's flagship tech skills programme, giving students a fully supported route into technology.\n\nThe Tech Scoholarship that goes beyond your degree is an in-person event for anyone curious about what\u2019s next in tech.",
-      "location": "Management School Lecture Theatre 1",
-      "start_date": "Wednesday 9 December 2026, 1:30pm to 4:00pm",
-      "start_date_iso": "2026-12-09T13:30:38+00:00",
-      "event_type": "Seminar",
+      "title": "Educational Livestream: Emperor Qinshihuang\u2019s Underground Army- Exploring the Terracotta Army Pits No. 1, No. 2 and No. 3",
+      "description": "Following the success of our previous educational livestreams from Emperor Qinshihuang's Mausoleum Site Museum in Xi'an, Chinese Studies at Lancaster University, in collaboration with Emperor Qinshihuang's Mausoleum Site Museum and Xidian University, is hosting an educational livestream.",
+      "location": "Online",
+      "start_date": "Friday 11 December 2026, 9:00am to 9:50am",
+      "start_date_iso": "2026-12-11T09:00:45+00:00",
+      "event_type": "Talk / Public Lecture",
       "is_paid": false,
       "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/techfirst-scholarship-launch-event-9-december-2026",
+      "url": "https://www.lancaster.ac.uk/events/educational-livestream-emperor-qinshihuangs-underground-army-exploring-the-terracotta-army-pits-no-1-no-2-and-no-3",
       "tags": [
-        "Arts",
-        "Biomedical Science/Biomedicine",
-        "Computing and Communications",
-        "Physics",
-        "Science"
+        "China",
+        "Chinese",
+        "Chinese Culture",
+        "Chinese Studies",
+        "culture"
       ],
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": true,
       "probable_reasons": [
-        "event type 'Seminar' often includes refreshments"
+        "event type 'Talk / Public Lecture' often includes refreshments"
       ],
-      "registration_url": "https://www.gov.uk/guidance/techfirst-undergraduate-scholarship",
+      "registration_url": "https://events.teams.microsoft.com/event/de99c44a-0568-4106-8f1c-f4901518c74b@9c9bcd11-977a-4e9c-a9a0-bc734090164a?source=copyLinkLegacyShareLinkDialog",
       "registration_deadline": ""
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "On Campus Tour - 9 December 2026, 16:00",
-      "description": "Your campus tour will last approximately 75 minutes.",
-      "location": "Welcome Hub",
-      "start_date": "Wednesday 9 December 2026, 4:00pm to 5:15pm",
-      "start_date_iso": "2026-12-09T16:00:00+00:00",
-      "event_type": "Campus Tour",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/on-campus-tour-2-december-2026-1600",
-      "tags": [
-        "Campus Tour",
-        "offer-holder",
-        "on-campus-tours",
-        "Postgraduate",
-        "Undergraduate"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
     },
     {
       "source": "lancaster.ac.uk",
@@ -2020,6 +1960,28 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "Postgraduate Live Stream Campus Tour - 13th January 2027",
+      "description": "A tour of Lancaster University campus hosted by our student ambassadors, delivered to you via a live stream. \n\nThe tour is designed to be accessed remotely, meaning you can explore our campus without travelling. \n",
+      "location": "On-line",
+      "start_date": "Wednesday 13 January 2027, 12:00pm to 12:45pm",
+      "start_date_iso": "2027-01-13T12:00:00+00:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/postgraduate-live-stream-campus-tour-14th-january-2026-2026-01-14-12-00-3",
+      "tags": [
+        "Campus Tour",
+        "online-event",
+        "Postgraduate",
+        "webinar"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "PhD in Higher Education: Research, Evaluation and Enhancement Applicant Webinar",
       "description": "Interested in our online PhD in Higher Education: Research, Evaluation and Enhancement?",
       "location": "Live Online",
@@ -2222,6 +2184,28 @@
         "on-campus-tours",
         "Postgraduate",
         "Undergraduate"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "How to apply for a master's at Lancaster University & funding options",
+      "description": "A practical information session on how to apply for postgraduate courses at Lancaster University",
+      "location": "On-line",
+      "start_date": "Wednesday 27 January 2027, 12:00pm to 12:45pm",
+      "start_date_iso": "2027-01-27T12:00:00+00:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/how-to-apply-for-a-masters-at-lancaster-university-funding-options",
+      "tags": [
+        "International",
+        "online-event",
+        "Postgraduate",
+        "webinar"
       ],
       "free_food": false,
       "matched_phrases": [],
@@ -2871,6 +2855,28 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "Postgraduate Careers, Support and Employability",
+      "description": "Where can your postgraduate qualification take you next? Are there opportunities to take part-time work whilst I study and what support options are there? What support can I expect once I graduate? This webinar will explain and more.",
+      "location": "On-line",
+      "start_date": "Tuesday 16 March 2027, 1:00pm to 1:30pm",
+      "start_date_iso": "2027-03-16T13:00:00+00:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/postgraduate-careers-and-employability-2025-02-19-13-00-2",
+      "tags": [
+        "Careers",
+        "On-line event",
+        "Postgraduate",
+        "webinar"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "On Campus Tour - 17 March 2027, 16:00",
       "description": "Your campus tour will last approximately 75 minutes.",
       "location": "Welcome Hub",
@@ -2949,6 +2955,28 @@
       "tags": [
         "digital-recruitment-event",
         "offer-holder-webinar"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "How to apply for a master's at Lancaster University & funding options",
+      "description": "A practical information session on how to apply for postgraduate courses at Lancaster University",
+      "location": "On-line",
+      "start_date": "Wednesday 31 March 2027, 12:00pm to 12:45pm",
+      "start_date_iso": "2027-03-31T12:00:00+01:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/how-to-apply-for-a-masters-at-lancaster-university-funding-options-2027-01-27-12-00",
+      "tags": [
+        "International",
+        "online-event",
+        "Postgraduate",
+        "webinar"
       ],
       "free_food": false,
       "matched_phrases": [],
