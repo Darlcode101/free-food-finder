@@ -1,39 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:33:27.071200+00:00",
+  "generated_at": "2026-12-13T11:40:36.440993+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Hike to Threlkeld",
-      "group_name": "Hiking Club",
-      "description": "",
-      "location": "",
-      "start_date": "Saturday 12 December 2026, 8:00am",
-      "start_date_iso": "2026-12-12T08:00:00",
-      "event_type": "Other",
-      "is_paid": true,
-      "url": "https://campus.hellorubric.com/?eid=93081",
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lusu.co.uk",
-      "title": "Coach Lead Session - Saturday",
-      "group_name": "Muay Thai Boxing",
-      "description": "Join us for our Coach Lead Training session! Make sure you have your membership, or message one of our team to arrange your first free session!",
-      "location": "George Fox Foyer, Lancaster University, Bailrigg, Lancaster, UK",
-      "start_date": "Saturday 12 December 2026, 2:00pm to 4:00pm",
-      "start_date_iso": "2026-12-12T14:00:00",
-      "event_type": "Class/Workshop",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87722",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Chess Sunday Socials in Town",
