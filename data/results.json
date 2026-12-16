@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:54:44.487619+00:00",
+  "generated_at": "2026-12-16T16:42:30.787674+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -320,6 +320,22 @@
       "registration_url": "https://campus.hellorubric.com/?eid=97368",
       "registration_deadline": "2027-01-15T07:40:00",
       "registration_status": "open",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "Emergency Outdoor First-Aid Training",
+      "group_name": "Hiking Club",
+      "description": "",
+      "location": "",
+      "start_date": "Saturday 16 January 2027, 8:00am",
+      "start_date_iso": "2027-01-16T08:00:00",
+      "event_type": "Trip/Camp",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=97499",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
@@ -1652,6 +1668,31 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "Guest lecture with Zain Javed - Cybersecurity Leader",
+      "description": "Meet Zain Javed in person for an informal deep dive into cybersecurity leadership and insights from the field.\n\nJoin us in person for a guest lecture with Zain Javed, a cybersecurity leader. Come hear from a leader in the world of cybersecurity!",
+      "location": "Lancaster University Management School",
+      "start_date": "Wednesday 13 January 2027, 1:00pm to 2:00pm",
+      "start_date_iso": "2027-01-13T13:00:46+00:00",
+      "event_type": "Talk / Public Lecture",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/guest-lecture-with-zain-javed-cybersecurity-leader",
+      "tags": [
+        "Public lecture",
+        "Talk"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": true,
+      "probable_reasons": [
+        "event type 'Talk / Public Lecture' often includes refreshments"
+      ],
+      "registration_url": "https://www.eventbrite.com/e/guest-lecture-with-zain-javed-cybersecurity-leader-tickets-2004760004139?aff=oddtdtcreator",
+      "registration_deadline": "2027-01-13T12:00:00Z",
+      "registration_status": "open"
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "Tai Chi ",
       "description": "Wednesdays 1:30-2:20 in the Roundhouse\n",
       "location": "Lancaster University Confucius Institute (The Roundhouse)",
@@ -2429,26 +2470,6 @@
     },
     {
       "source": "lancaster.ac.uk",
-      "title": "Colleges and Community at Lancaster University - Applicant Webinar",
-      "description": "Lancaster is proud to be one of only a handful of UK universities to have a collegiate system. We have nine colleges in total, and every student belongs to a college, whether you live on campus or choose to commute. ",
-      "location": "Online (Zoom)",
-      "start_date": "Wednesday 3 March 2027, 12:30pm to 1:15pm",
-      "start_date_iso": "2027-03-03T12:30:36+00:00",
-      "event_type": "Webinar",
-      "is_paid": false,
-      "registration_required": true,
-      "url": "https://www.lancaster.ac.uk/events/colleges-and-community-at-lancaster-university",
-      "tags": [
-        "digital-recruitment-event",
-        "offer-holder-webinar"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
       "title": "On Campus Tour - 3 March 2027, 16:00",
       "description": "Your campus tour will last approximately 75 minutes.",
       "location": "Welcome Hub",
@@ -2481,6 +2502,26 @@
       "is_paid": false,
       "registration_required": true,
       "url": "https://www.lancaster.ac.uk/events/colleges-and-community-at-lancaster-university-2027-03-03-17-00",
+      "tags": [
+        "digital-recruitment-event",
+        "offer-holder-webinar"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "Colleges and Community at Lancaster University - Applicant Webinar",
+      "description": "Lancaster is proud to be one of only a handful of UK universities to have a collegiate system. We have nine colleges in total, and every student belongs to a college, whether you live on campus or choose to commute. ",
+      "location": "Online (Zoom)",
+      "start_date": "Thursday 4 March 2027, 12:30pm to 1:15pm",
+      "start_date_iso": "2027-03-04T12:30:36+00:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/colleges-and-community-at-lancaster-university",
       "tags": [
         "digital-recruitment-event",
         "offer-holder-webinar"
@@ -3591,7 +3632,7 @@
       "event_type": "Social Event",
       "is_paid": false,
       "registration_required": false,
-      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-17-17-00",
+      "url": "https://www.lancaster.ac.uk/bowland/events/colleges-wheres-the-food-2027-03-11-12-30",
       "tags": [
         "9 College event",
         "All Postgraduates",
@@ -3845,5 +3886,5 @@
     }
   ],
   "free_food_count": 27,
-  "probable_free_food_count": 8
+  "probable_free_food_count": 9
 }
