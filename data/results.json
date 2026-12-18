@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:59:14.130347+00:00",
+  "generated_at": "2026-12-18T17:35:26.171346+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -1949,6 +1949,28 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "MSc in Forensic Linguistics & Speech Science (FLiSS): meet the team (2027)",
+      "description": "There has never been more information at our fingertips, but this mass of spoken and written data poses rapidly evolving new challenges for security, protection, and intelligence roles.",
+      "location": "- Microsoft Teams",
+      "start_date": "Tuesday 26 January 2027, 11:00am to 11:50am",
+      "start_date_iso": "2027-01-26T11:00:57+00:00",
+      "event_type": "Webinar",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/msc-in-forensic-linguistics-speech-science-fliss-meet-the-team-2027",
+      "tags": [
+        "English Language and Linguistics",
+        "forensic linguistics",
+        "forensic speech science",
+        "Postgraduate"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "How to apply for a master's at Lancaster University & funding options",
       "description": "A practical information session on how to apply for postgraduate courses at Lancaster University",
       "location": "On-line",
@@ -2102,6 +2124,48 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "New Portuguese Cinema: The Portuguese",
+      "description": "A road movie across Portugal, set to the protest songs of the 1974 Revolution. Opening film of a free season of new Portuguese cinema at The Dukes, Lancaster. In Portuguese with English subtitles.",
+      "location": "The Dukes",
+      "start_date": "Sunday 7 February 2027, 2:00pm to 4:00pm",
+      "start_date_iso": "2027-02-07T14:00:05+00:00",
+      "event_type": "Concert or Performance",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/the-portuguese-portugueses-portuguese-identities-film-season",
+      "tags": [
+        "Film",
+        "Languages",
+        "Portuguese"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "New Portuguese Cinema: The Scent of Things Remembered",
+      "description": "A veteran of Portugal's colonial war, the woman who cares for him, and the ghosts of the past. Part of a free season of new Portuguese cinema at The Dukes, Lancaster. In Portuguese with English subtitles.",
+      "location": "The Dukes",
+      "start_date": "Tuesday 9 February 2027, 7:30pm to 9:10pm",
+      "start_date_iso": "2027-02-09T19:30:30+00:00",
+      "event_type": "Concert or Performance",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/new-portuguese-cinema-the-scent-of-things-remembered",
+      "tags": [
+        "Film",
+        "Languages",
+        "Portuguese"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "PhD in Higher Education: Research, Evaluation and Enhancement Applicant Webinar",
       "description": "Interested in our online PhD in Higher Education: Research, Evaluation and Enhancement?",
       "location": "Live Online",
@@ -2162,6 +2226,27 @@
         "national pool lifeguard qualification",
         "sports centre",
         "swimming"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "New Portuguese Cinema: Daniel and Daniela",
+      "description": "An 83-year-old father, his 12-year-old daughter, and a journey back to his roots in Africa. Part of a free season of new Portuguese cinema at The Dukes, Lancaster. In Portuguese with English subtitles.",
+      "location": "The Dukes",
+      "start_date": "Tuesday 16 February 2027, 7:30pm to 8:45pm",
+      "start_date_iso": "2027-02-16T19:30:39+00:00",
+      "event_type": "Concert or Performance",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/new-portuguese-cinema-daniel-and-daniela",
+      "tags": [
+        "Film",
+        "Languages",
+        "Portuguese"
       ],
       "free_food": false,
       "matched_phrases": [],
@@ -2413,6 +2498,27 @@
     },
     {
       "source": "lancaster.ac.uk",
+      "title": "New Portuguese Cinema: Hands in the Fire",
+      "description": "Behind the walls of an old Douro manor, nothing is quite what it seems. Part of a free season of new Portuguese cinema at The Dukes, Lancaster. In Portuguese with English subtitles.",
+      "location": "The Dukes",
+      "start_date": "Tuesday 2 March 2027, 7:30pm to 9:20pm",
+      "start_date_iso": "2027-03-02T19:30:42+00:00",
+      "event_type": "Concert or Performance",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/new-portuguese-cinema-hands-in-the-fire",
+      "tags": [
+        "Film",
+        "Languages",
+        "Portuguese"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
       "title": "On Campus Tour - 3 March 2027, 16:00",
       "description": "Your campus tour will last approximately 75 minutes.",
       "location": "Welcome Hub",
@@ -2514,6 +2620,27 @@
         "on-campus-tours",
         "Postgraduate",
         "Undergraduate"
+      ],
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lancaster.ac.uk",
+      "title": "New Portuguese Cinema: The Art of Dying Far Away",
+      "description": "A couple's divorce is going smoothly. Then there's the turtle. Closing film of a free season of new Portuguese cinema at The Dukes, Lancaster. In Portuguese with English subtitles.",
+      "location": "The Dukes",
+      "start_date": "Sunday 7 March 2027, 7:30pm to 9:00pm",
+      "start_date_iso": "2027-03-07T19:30:28+00:00",
+      "event_type": "Concert or Performance",
+      "is_paid": false,
+      "registration_required": true,
+      "url": "https://www.lancaster.ac.uk/events/new-portuguese-cinema-the-art-of-dying-far-away",
+      "tags": [
+        "Film",
+        "Languages",
+        "Portuguese"
       ],
       "free_food": false,
       "matched_phrases": [],
