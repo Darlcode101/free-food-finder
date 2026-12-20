@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-19T20:53:15.049244+00:00",
+  "generated_at": "2026-12-20T03:39:45.462008+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Coach Lead Session - Saturday",
-      "group_name": "Muay Thai Boxing",
-      "description": "Join us for our Coach Lead Training session! Make sure you have your membership, or message one of our team to arrange your first free session!",
-      "location": "George Fox Foyer, Lancaster University, Bailrigg, Lancaster, UK",
-      "start_date": "Saturday 19 December 2026, 2:00pm to 4:00pm",
-      "start_date_iso": "2026-12-19T14:00:00",
-      "event_type": "Class/Workshop",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87723",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Chess Sunday Socials in Town",
@@ -1354,28 +1337,6 @@
       "matched_phrases": [],
       "probable_free_food": false,
       "probable_reasons": []
-    },
-    {
-      "source": "lancaster.ac.uk",
-      "title": "Disability History Month",
-      "description": "We'll be recognising this year's theme of Disability, Politics and Democracy through exhibition and crafty conversations.",
-      "location": "Library",
-      "start_date": "Thursday 19 November 2026, 12:00am to Saturday 19 December 2026, 11:59pm",
-      "start_date_iso": "2026-11-19T00:00:48+00:00",
-      "event_type": "Meeting or Networking",
-      "is_paid": false,
-      "registration_required": false,
-      "url": "https://www.lancaster.ac.uk/events/disability-history-month",
-      "tags": [
-        "Equality, Diversity and Inclusion",
-        "Wellness"
-      ],
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": true,
-      "probable_reasons": [
-        "event type 'Meeting or Networking' often includes refreshments"
-      ]
     },
     {
       "source": "lancaster.ac.uk",
@@ -3910,5 +3871,5 @@
     }
   ],
   "free_food_count": 27,
-  "probable_free_food_count": 9
+  "probable_free_food_count": 8
 }
