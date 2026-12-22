@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:14:15.061558+00:00",
+  "generated_at": "2026-12-22T00:03:04.506088+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Level 1 Training Session - Monday",
-      "group_name": "Muay Thai Boxing",
-      "description": "Join us for our Level 1 Training session! Make sure you have your membership, or message one of our team to arrange your first free session!",
-      "location": "George Fox Foyer, Lancaster University, Bailrigg, Lancaster, UK",
-      "start_date": "Monday 21 December 2026, 6:00pm to 8:00pm",
-      "start_date_iso": "2026-12-21T18:00:00",
-      "event_type": "Class/Workshop",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87697",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Chess Wednesday Social",
