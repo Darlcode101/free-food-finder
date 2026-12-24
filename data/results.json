@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:34:53.342887+00:00",
+  "generated_at": "2026-12-24T04:52:47.168613+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Chess Wednesday Social",
-      "group_name": "Chess",
-      "description": "Chess Society meets every Wednesday from 6-10. This will include a mix of both competitions (like ECF rated rapids and a 960 tournament) and casual society meetups. Ratings will range from 2000 to people who have never played before. Check the discord or Instagram story for exact details on what that exact Wednesday social will entail. We meet in Welcome Centre LT1 on weeks 2,4,6,8,10 and in Welcome Centre LT2 all other weeks of every term. We hope to see everyone there and please feel free to message an exec if you have any questions about our socials.",
-      "location": "Welcome Centre, Bailrigg, Lancaster, UK",
-      "start_date": "Wednesday 23 December 2026, 6:00pm to 10:00pm",
-      "start_date_iso": "2026-12-23T18:00:00",
-      "event_type": "Sport/Competition",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87368",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Level 2 Training Session - Thursday",
