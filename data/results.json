@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:29:36.841140+00:00",
+  "generated_at": "2026-12-25T04:39:05.136163+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Level 2 Training Session - Thursday",
-      "group_name": "Muay Thai Boxing",
-      "description": "Join us for our Level 2 Training session! Make sure you have your membership, or message one of our team to arrange your first free session!",
-      "location": "County South Lecture Theatre, Lancaster University, Bailrigg, Lancaster, UK",
-      "start_date": "Thursday 24 December 2026, 6:00pm to 8:00pm",
-      "start_date_iso": "2026-12-24T18:00:00",
-      "event_type": "Class/Workshop",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87711",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Coach Lead Session - Saturday",
