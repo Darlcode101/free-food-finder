@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:40:39.690287+00:00",
+  "generated_at": "2026-12-27T21:53:40.103280+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -217,6 +217,22 @@
       "is_paid": false,
       "url": "https://campus.hellorubric.com/?eid=87422",
       "registration_required": false,
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "Term 2 Block Payment ",
+      "group_name": "Ballroom Dancesport Society",
+      "description": "",
+      "location": "",
+      "start_date": "Monday 18 January 2027, 10:00am",
+      "start_date_iso": "2027-01-18T10:00:00",
+      "event_type": "Class/Workshop",
+      "is_paid": true,
+      "url": "https://campus.hellorubric.com/?eid=97158",
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
