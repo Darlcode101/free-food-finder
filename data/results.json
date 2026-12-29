@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:35:03.289380+00:00",
+  "generated_at": "2026-12-29T01:29:50.395438+00:00",
   "events": [
-    {
-      "source": "lusu.co.uk",
-      "title": "Level 1 Training Session - Monday",
-      "group_name": "Muay Thai Boxing",
-      "description": "Join us for our Level 1 Training session! Make sure you have your membership, or message one of our team to arrange your first free session!",
-      "location": "George Fox Foyer, Lancaster University, Bailrigg, Lancaster, UK",
-      "start_date": "Monday 28 December 2026, 6:00pm to 8:00pm",
-      "start_date_iso": "2026-12-28T18:00:00",
-      "event_type": "Class/Workshop",
-      "is_paid": false,
-      "url": "https://campus.hellorubric.com/?eid=87698",
-      "registration_required": false,
-      "free_food": false,
-      "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
-    },
     {
       "source": "lusu.co.uk",
       "title": "Chess Wednesday Social",
@@ -183,6 +166,23 @@
       "event_type": "Trip/Camp",
       "is_paid": true,
       "url": "https://campus.hellorubric.com/?eid=97499",
+      "free_food": false,
+      "matched_phrases": [],
+      "probable_free_food": false,
+      "probable_reasons": []
+    },
+    {
+      "source": "lusu.co.uk",
+      "title": "!RESERVE TICKET! Freaky and Fabulous Showcase",
+      "group_name": "Pole Fitness",
+      "description": "Don't let their fabulous looks deceive you\u00a0 as what lies beneath is something freaky in this Monster-High x Y2K 2027 Opening Showcase. With our amazing society members performing as well as Zac and Kat from Ember Studios , this is a show you won't want to miss. Book your reserve place here to pay at the door (cash or card): \u00a34 for members, \u00a35 for non-members. Further details can be found on our Instagram or news page here on Rubric.",
+      "location": "Ember Studios, 63 North Road, Lancaster, UK",
+      "start_date": "Saturday 16 January 2027, 6:00pm to 9:00pm",
+      "start_date_iso": "2027-01-16T18:00:00",
+      "event_type": "Show/Performance",
+      "is_paid": false,
+      "url": "https://campus.hellorubric.com/?eid=97940",
+      "registration_required": false,
       "free_food": false,
       "matched_phrases": [],
       "probable_free_food": false,
