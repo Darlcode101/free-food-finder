@@ -9,7 +9,7 @@ date and time in the address:
 The site's pages are an empty JavaScript app, and the API that fills them
 (fraserhouse.spaces.nexudus.com) disallows all robots, so don't use it.
 
-Only the speaker talks held at Fraser House itself ("Fraser House Talks X
+Only the speaker talks held at Fraser House itself ("Fraser House Talk X
 ...") have food; the pub meetups run by the same community don't. So only
 those talks get an `event_type`, which is what the probable-food heuristic
 looks at.
@@ -57,10 +57,10 @@ def parse_event(url: str, slug: str, today: date) -> dict:
         )
         start = start or when.isoformat()
 
-    on_site_talk = name.startswith("fraser-house-talks")
+    on_site_talk = name.startswith("fraser-house-talk")
     return {
         "source": "fraserhousehub.co.uk",
-        "title": name.replace("-", " ").title(),
+        "title": " ".join(name.replace("-", " ").split()).title(),
         "description": "",
         "location": "Fraser House" if on_site_talk else "",
         # A date with no time would otherwise display as midnight.

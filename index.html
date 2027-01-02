@@ -1,406 +1,304 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free Food Finder — Lancaster</title>
+  <title>Free Food Finder, Lancaster</title>
+  <meta name="description" content="When and where the next free food is at Lancaster University and in town.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='8' fill='%23c4201d'/><circle cx='8' cy='8' r='4.5' fill='none' stroke='white' stroke-width='1.2'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
   <style>
     :root {
       color-scheme: light dark;
-      --border: color-mix(in srgb, CanvasText 15%, transparent);
-      --border-strong: color-mix(in srgb, CanvasText 30%, transparent);
-      --muted: color-mix(in srgb, CanvasText 55%, Canvas);
-      --accent: #1f6f4a;
-      --accent-bg: color-mix(in srgb, var(--accent) 14%, Canvas);
-      --probable: #a3690a;
-      --probable-bg: color-mix(in srgb, var(--probable) 14%, Canvas);
-      --signup: #b3261e;
-      --signup-bg: color-mix(in srgb, var(--signup) 12%, Canvas);
+      --bg: light-dark(#fff, #161413);
+      --ink: light-dark(#1b1715, #f3efec);
+      --soft: light-dark(#6a625e, #a79e99);
+      --line: light-dark(#ddd6d2, #3a3532);
+      --red: light-dark(#c4201d, #ff7a6e);
+      --band: light-dark(#c4201d, #a51a18);
     }
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; min-width: 0; }
     body {
-      font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 2.5rem 1.5rem 4rem;
-      background: Canvas;
-      color: CanvasText;
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1rem/1.45 Archivo, "Helvetica Neue", Arial, sans-serif;
     }
-    header { margin-bottom: 2rem; }
-    h1 {
-      font-size: 1.375rem;
-      font-weight: 600;
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 max(1.25rem, 4vw); }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+    p, h1, h2 { margin: 0; }
+
+    header { background: var(--band); color: #fff; padding: 1.1rem 0 2.4rem; }
+    h1 { font-size: 1rem; font-weight: 600; }
+    #next { margin-top: 2.4rem; min-height: 9.5rem; }
+    #next strong {
+      display: block;
+      font-size: clamp(2.3rem, 7.5vw, 4.25rem);
+      font-weight: 800;
+      font-stretch: 75%;
+      line-height: 1;
       letter-spacing: -0.01em;
-      margin: 0 0 0.35rem;
-    }
-    #updated { color: var(--muted); font-size: 0.85rem; }
-
-    .calendar {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem 1.1rem 1.25rem;
-      margin-bottom: 2rem;
-    }
-    .calendar-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.75rem;
-    }
-    .calendar-head h2 { font-size: 0.95rem; font-weight: 600; margin: 0; }
-    .calendar-nav { display: flex; gap: 0.25rem; }
-    .calendar-nav button, #clear-filter {
-      border: 1px solid var(--border);
-      background: transparent;
-      color: CanvasText;
-      border-radius: 6px;
-      padding: 0.25rem 0.6rem;
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-    .calendar-nav button:hover, #clear-filter:hover { border-color: var(--border-strong); }
-    .weekdays, .days {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 4px;
-      text-align: center;
-    }
-    .weekdays { color: var(--muted); font-size: 0.7rem; margin-bottom: 0.35rem; }
-    .day {
-      position: relative;
-      aspect-ratio: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.8rem;
-      border-radius: 6px;
-      color: CanvasText;
-    }
-    .day.empty { visibility: hidden; }
-    .day.has-events { cursor: pointer; font-weight: 600; }
-    .day.has-events:hover { background: var(--border); }
-    .day.has-events::after {
-      content: "";
-      position: absolute;
-      bottom: 4px;
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-    .day.probable-only::after { background: var(--probable); }
-    .day.selected { background: var(--accent); color: white; }
-    .day.selected::after { background: white; }
-    .day.today { border: 1px solid var(--border-strong); }
-
-    #filter-bar {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1rem;
-      font-size: 0.85rem;
-      color: var(--muted);
+      margin: 0.35rem 0 0.8rem;
+      text-wrap: balance;
     }
 
-    section { margin-bottom: 2rem; }
-    section > h2 { font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem; }
-    .section-note { color: var(--muted); font-size: 0.82rem; margin: -0.5rem 0 0.9rem; }
+    main.wrap { display: grid; grid-template-columns: 1fr 17rem; gap: 2.5rem 4rem; padding-top: 2.25rem; padding-bottom: 3rem; }
+    #calendar { grid-column: 2; grid-row: 1; align-self: start; position: sticky; top: 1.5rem; }
+    #list { grid-column: 1; grid-row: 1; }
 
-    .event {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem 1.1rem;
-      margin-bottom: 0.6rem;
+    .month { display: flex; align-items: center; }
+    .month h2 { flex: 1; font-size: 1rem; font-weight: 700; }
+    .month button { width: 2.5rem; height: 2.5rem; font-size: 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+    .grid > * { height: 2.4rem; display: grid; place-items: center; }
+    .grid .wd { color: var(--soft); height: 1.8rem; }
+    .grid .past { color: var(--soft); }
+    .grid i { font-style: normal; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; }
+    .grid .today { font-weight: 800; text-decoration: underline; text-underline-offset: 0.2em; }
+    .grid .food i { background: var(--band); color: #fff; font-weight: 700; }
+    .grid .maybe i { border: 1.5px solid var(--red); }
+    .grid [aria-pressed=true] i { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .key { color: var(--soft); font-size: 0.875rem; margin-top: 0.5rem; }
+
+    #filter { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; margin-bottom: 1.75rem; font-weight: 700; }
+    #filter[hidden] { display: none; }
+    #filter button { font-weight: 400; text-decoration: underline; text-underline-offset: 0.18em; padding: 0.5rem 0; }
+
+    section + section { margin-top: 3rem; }
+    section h2 { font-size: 1.6rem; font-weight: 800; font-stretch: 80%; line-height: 1.1; }
+    section h2 + p { color: var(--soft); margin-top: 0.3rem; max-width: 34rem; }
+    .rows { margin-top: 1rem; border-top: 2px solid var(--ink); }
+    .row { display: grid; grid-template-columns: 6rem 6.75rem 1fr; gap: 0 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+    .row time { font-weight: 700; }
+    .row .hours { font-variant-numeric: tabular-nums; }
+    .row .what a { text-decoration-color: var(--line); }
+    .row .what a:hover { text-decoration-color: currentColor; }
+    .row small { display: block; font-size: 0.875rem; color: var(--soft); }
+    .row small a, .row .due { color: var(--red); font-weight: 600; }
+    summary { cursor: pointer; padding: 0.8rem 0; font-weight: 600; }
+    details .rows { margin-top: 0; border-top: 1px solid var(--line); }
+
+    footer { border-top: 1px solid var(--line); padding: 1.25rem 0 2.5rem; color: var(--soft); font-size: 0.875rem; }
+    footer p { max-width: 40rem; }
+
+    @media (max-width: 760px) {
+      #next { margin-top: 1.6rem; }
+      main.wrap { grid-template-columns: 1fr; gap: 2rem; padding-top: 1.25rem; }
+      #calendar, #list { grid-column: 1; grid-row: auto; position: static; }
+      .row { grid-template-columns: 5.5rem 1fr; }
+      .row .what { grid-column: 2; }
     }
-    .event h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.2rem; }
-    .event h3 a { color: inherit; text-decoration: none; }
-    .event h3 a:hover { text-decoration: underline; }
-    .event .meta { color: var(--muted); font-size: 0.82rem; margin-bottom: 0.4rem; }
-    .event .desc { font-size: 0.88rem; line-height: 1.4; }
-    .event .why { color: var(--probable); font-size: 0.78rem; margin-top: 0.4rem; }
-    .tag {
-      display: inline-block;
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-      padding: 0.15rem 0.5rem;
-      border-radius: 999px;
-      margin-bottom: 0.5rem;
-    }
-    .tag.confirmed { background: var(--accent-bg); color: var(--accent); }
-    .tag.probable { background: var(--probable-bg); color: var(--probable); }
-    .tag.signup { background: var(--signup-bg); color: var(--signup); margin-left: 0.25rem; }
-    .actions { margin-top: 0.7rem; }
-    .register {
-      display: inline-block;
-      background: var(--accent);
-      color: white;
-      text-decoration: none;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.35rem 0.8rem;
-      border-radius: 6px;
-    }
-    .register:hover { filter: brightness(1.1); }
-    .register.closed { background: var(--border); color: var(--muted); }
-    .deadline { color: var(--muted); font-size: 0.8rem; margin-left: 0.6rem; }
-    .deadline.soon { color: var(--signup); font-weight: 600; }
-    .group { margin-bottom: 0.6rem; }
-    .group > summary {
-      cursor: pointer;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.8rem 1.1rem;
-      margin-bottom: 0.6rem;
-      font-weight: 600;
-    }
-    .group > summary:hover { border-color: var(--border-strong); }
-    .group > summary span { color: var(--muted); font-size: 0.82rem; font-weight: 400; margin-left: 0.4rem; }
-    .empty-state { color: var(--muted); font-size: 0.9rem; padding: 0.5rem 0; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Free Food Finder — Lancaster</h1>
-    <p id="updated">Loading…</p>
+    <div class="wrap">
+      <h1>Free Food Finder, Lancaster</h1>
+      <div id="next" aria-live="polite"></div>
+    </div>
   </header>
 
-  <div class="calendar" id="calendar"></div>
+  <main class="wrap">
+    <div id="calendar"></div>
+    <div id="list">
+      <div id="filter" hidden><span></span><button type="button">Show all dates</button></div>
+      <div id="events"></div>
+    </div>
+  </main>
 
-  <div id="filter-bar">
-    <span id="filter-label"></span>
-    <button id="clear-filter">Show all</button>
-  </div>
-
-  <section>
-    <h2>Confirmed free food</h2>
-    <div id="confirmed-events"></div>
-  </section>
-
-  <section id="probable-section">
-    <h2>Probably has food</h2>
-    <p class="section-note">Talks, seminars and networking events with a guest speaker often serve food or drinks without saying so in the listing — these are a heuristic guess, not confirmed.</p>
-    <div id="probable-events"></div>
-  </section>
+  <footer>
+    <div class="wrap">
+      <p><span id="updated"></span> Listings come from the university, its colleges, the Students' Union, Fraser House and Meetup, and are checked every six hours. Look at the event page before you set off. <a href="https://github.com/Darlcode101/free-food-finder">Code on GitHub</a></p>
+    </div>
+  </footer>
 
   <script>
-    let confirmed = [];
-    let probable = [];
-    let calendarMonth = new Date();
-    let selectedDate = null;
-    let wtfOpen = false;
+    const $ = id => document.getElementById(id);
+    const now = new Date();
+    let events = [];
+    let month = new Date(now.getFullYear(), now.getMonth(), 1);
+    let selected = null;
+    let moreOpen = false;
 
-    // Everything shown on a card is scraped from other people's sites, so it
-    // must never be inserted as HTML, and links must be ordinary web links.
+    // Everything listed is scraped from other people's sites, so it must
+    // never be inserted as HTML, and links must be ordinary web links.
     const esc = value => String(value ?? '').replace(/[&<>"']/g,
       c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const safeUrl = url => /^https?:\/\//i.test(url || '') ? esc(url) : '#';
+    const link = (url, text) => `<a href="${safeUrl(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 
-    function dayKey(date) {
-      // Avoid toISOString() here: it converts to UTC, which can shift the
-      // calendar date by a day depending on the viewer's timezone. Event
-      // dates are compared as plain "YYYY-MM-DD" strings taken directly
-      // from the source data, so the grid must use the same local-literal
-      // format rather than a UTC-normalized one.
-      const y = date.getFullYear();
-      const m = String(date.getMonth() + 1).padStart(2, '0');
-      const d = String(date.getDate()).padStart(2, '0');
-      return `${y}-${m}-${d}`;
+    // Local date, not toISOString(): that converts to UTC and can land on
+    // the wrong day.
+    const dayKey = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');
+    const fromKey = key => new Date(key + 'T00:00:00');
+    const fmt = (date, options) => date.toLocaleDateString('en-GB', options);
+    const short = date => fmt(date, { weekday: 'short', day: 'numeric', month: 'short' }).replace(',', '');
+    const today = dayKey(now);
+
+    const isWtf = e => e.source === 'lancaster.ac.uk/colleges';
+    // "COM - County Bar Area 2": the building code is no help to anyone.
+    const place = e => isWtf(e) ? (e.location || '').replace(/^[A-Z]{3} - /, '') : e.location || '';
+
+    // Sources give the end only inside text like "Tuesday 19 January 2027,
+    // 12:00pm to 1:00pm" or "... 9:00am to Thursday 4 March 2027, 12:30pm".
+    function addTimes(e) {
+      e.day = (e.start_date_iso || '').slice(0, 10);
+      const text = e.start_date || '';
+      const clocks = [...text.matchAll(/(\d{1,2}):(\d\d)([ap]m)/g)];
+      const dates = [...text.matchAll(/\d{1,2} [A-Z][a-z]+ \d{4}/g)];
+      const at = (key, c) => {
+        const d = fromKey(key);
+        d.setHours(c[1] % 12 + (c[3] === 'pm' ? 12 : 0), +c[2]);
+        return d;
+      };
+      const label = c => c[1] + (c[2] === '00' ? '' : ':' + c[2]);
+      const [a, b] = clocks;
+      const lastDate = dates.length > 1 ? new Date(dates[1][0]) : null;
+      const lastKey = lastDate && !isNaN(lastDate) ? dayKey(lastDate) : e.day;
+
+      e.hours = '';
+      if (lastKey !== e.day) e.hours = 'to ' + short(fromKey(lastKey));
+      else if (a && b) e.hours = (a[3] === b[3] ? label(a) : label(a) + a[3]) + '–' + label(b) + b[3];
+      else if (a) e.hours = label(a) + a[3];
+
+      if (!e.day) return e;
+      e.start = a ? at(e.day, a) : fromKey(e.day);
+      e.end = b ? at(lastKey, b) : fromKey(lastKey);
+      if (!b) e.end.setHours(23, 59);
+      return e;
     }
 
-    function datesOf(list) {
-      return new Set(list.filter(e => e.start_date_iso).map(e => e.start_date_iso.slice(0, 10)));
+    function signUp(e) {
+      if (!e.registration_required) return '';
+      if (e.registration_status === 'sold_out') return 'Fully booked';
+      const iso = e.registration_deadline;
+      let due = iso ? new Date(iso.length === 10 ? iso + 'T23:59:59' : iso) : null;
+      // Organisers sometimes leave sales open past the event itself.
+      if (due && e.start && e.start < due) due = e.start;
+      if (due && due < now) return 'Booking closed';
+      const by = due && !isNaN(due) && dayKey(due) !== e.day ? ' by ' + short(due) : '';
+      return e.registration_url
+        ? link(e.registration_url, 'Sign up' + by)
+        : `<span class="due">Sign-up needed${esc(by)}</span>`;
+    }
+
+    function row(e) {
+      const title = isWtf(e) ? place(e) || "Where's the Food?" : e.title;
+      const notes = [
+        isWtf(e) ? '' : esc([e.group_name, place(e)].filter(Boolean).join(', ')),
+        signUp(e),
+      ].filter(Boolean).join(' · ');
+      const quote = e.free_food && !isWtf(e) && e.matched_phrases?.length ? `<small>“${esc(e.matched_phrases[0])}”</small>` : '';
+      return `<div class="row">
+        <time datetime="${esc(e.day)}">${e.day ? esc(short(fromKey(e.day))) : 'No date'}</time>
+        <span class="hours">${esc(e.hours)}</span>
+        <div class="what">${link(e.url, title)}${quote}${notes ? `<small>${notes}</small>` : ''}</div>
+      </div>`;
+    }
+
+    const rows = list => `<div class="rows">${list.map(row).join('')}</div>`;
+
+    function section(title, note, list, fold = false) {
+      if (!list.length) return '';
+      // A long series shows its next few and tucks the rest away.
+      const visible = fold && !selected && list.length > 5 ? 4 : list.length;
+      const rest = list.slice(visible);
+      const more = rest.length
+        ? `<details${moreOpen ? ' open' : ''}><summary>${rest.length} more, up to ${esc(short(fromKey(rest.at(-1).day)))}</summary>${rows(rest)}</details>`
+        : '';
+      return `<section><h2>${title}</h2><p>${note}</p>${rows(list.slice(0, visible))}${more}</section>`;
+    }
+
+    function renderNext() {
+      const e = events.find(e => e.free_food && e.start && e.registration_status !== 'sold_out');
+      if (!e) {
+        $('next').innerHTML = `<p>Next free food</p><strong>Nothing confirmed yet</strong>`;
+        return;
+      }
+      const days = Math.round((fromKey(e.day) - fromKey(today)) / 864e5);
+      const on = e.start <= now;
+      const when = on ? 'Free food right now' : days === 0 ? 'Free food today' : days === 1 ? 'Free food tomorrow' : 'Next free food';
+      const date = days > 1 ? esc(fmt(e.start, { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '')) + '<br>' : '';
+      const what = isWtf(e) ? "Where's the Food? college meal" : e.title;
+      const book = e.registration_required ? 'You need to sign up.' : e.registration_required === false ? 'No need to book.' : '';
+      $('next').innerHTML = `<p>${when}${days > 1 ? `, in ${days} days` : ''}</p>
+        <strong>${date}${esc([e.hours, place(e)].filter(Boolean).join(', '))}</strong>
+        <p>${link(e.url, what)}. ${book}</p>`;
     }
 
     function renderCalendar() {
-      const container = document.getElementById('calendar');
-      const year = calendarMonth.getFullYear();
-      const month = calendarMonth.getMonth();
-      const monthLabel = calendarMonth.toLocaleString(undefined, { month: 'long', year: 'numeric' });
-
-      const confirmedDays = datesOf(confirmed);
-      const probableDays = datesOf(probable);
-
-      const firstOfMonth = new Date(year, month, 1);
-      const startOffset = (firstOfMonth.getDay() + 6) % 7; // Monday-first grid
-      const daysInMonth = new Date(year, month + 1, 0).getDate();
-      const todayKey = dayKey(new Date());
-
-      let cells = '';
-      for (let i = 0; i < startOffset; i++) cells += '<div class="day empty"></div>';
-      for (let d = 1; d <= daysInMonth; d++) {
-        const key = dayKey(new Date(year, month, d));
-        const classes = ['day'];
-        if (confirmedDays.has(key)) classes.push('has-events');
-        else if (probableDays.has(key)) classes.push('has-events', 'probable-only');
-        if (key === todayKey) classes.push('today');
-        if (key === selectedDate) classes.push('selected');
-        cells += `<div class="${classes.join(' ')}" data-date="${key}">${d}</div>`;
+      const y = month.getFullYear(), m = month.getMonth();
+      const lead = (month.getDay() + 6) % 7; // weeks start on Monday
+      const food = new Set(events.filter(e => e.free_food).map(e => e.day));
+      const maybe = new Set(events.filter(e => e.probable_free_food).map(e => e.day));
+      let cells = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(d => `<span class="wd">${d}</span>`).join('') + '<span></span>'.repeat(lead);
+      for (let d = 1; d <= new Date(y, m + 1, 0).getDate(); d++) {
+        const key = dayKey(new Date(y, m, d));
+        const kind = food.has(key) ? 'food' : maybe.has(key) ? 'maybe' : '';
+        const cls = [kind, key === today ? 'today' : key < today ? 'past' : ''].join(' ');
+        const label = `${fmt(new Date(y, m, d), { day: 'numeric', month: 'long' })}, ${kind === 'food' ? 'free food' : 'might have food'}`;
+        cells += kind
+          ? `<button type="button" class="${cls}" data-day="${key}" aria-pressed="${key === selected}" aria-label="${label}"><i>${d}</i></button>`
+          : `<span class="${cls}"><i>${d}</i></span>`;
       }
-
-      container.innerHTML = `
-        <div class="calendar-head">
-          <h2>${monthLabel}</h2>
-          <div class="calendar-nav">
-            <button id="prev-month" aria-label="Previous month">‹</button>
-            <button id="next-month" aria-label="Next month">›</button>
-          </div>
+      $('calendar').innerHTML = `
+        <div class="month">
+          <h2>${fmt(month, { month: 'long', year: 'numeric' })}</h2>
+          <button type="button" data-step="-1" aria-label="Previous month">‹</button>
+          <button type="button" data-step="1" aria-label="Next month">›</button>
         </div>
-        <div class="weekdays">${['Mo','Tu','We','Th','Fr','Sa','Su'].map(d => `<div>${d}</div>`).join('')}</div>
-        <div class="days">${cells}</div>
-      `;
-
-      document.getElementById('prev-month').onclick = () => {
-        calendarMonth = new Date(year, month - 1, 1);
-        renderCalendar();
-      };
-      document.getElementById('next-month').onclick = () => {
-        calendarMonth = new Date(year, month + 1, 1);
-        renderCalendar();
-      };
-      container.querySelectorAll('.day.has-events').forEach(el => {
-        el.onclick = () => {
-          selectedDate = el.dataset.date === selectedDate ? null : el.dataset.date;
-          renderCalendar();
-          renderEvents();
-        };
-      });
+        <div class="grid">${cells}</div>
+        <p class="key">Filled days have free food. Ringed days might.</p>`;
     }
 
-    // registration_deadline is either a full timestamp (from the booking
-    // site) or a bare "YYYY-MM-DD" (from "Booking closes on ..." text on the
-    // university page) — the latter means booking is open all that day.
-    function parseDeadline(iso) {
-      if (!iso) return null;
-      const dateOnly = iso.length === 10;
-      const date = new Date(dateOnly ? iso + 'T23:59:59' : iso);
-      return isNaN(date) ? null : { date, dateOnly };
+    function renderList() {
+      const shown = selected ? events.filter(e => e.day === selected) : events;
+      const sure = shown.filter(e => e.free_food);
+      $('filter').hidden = !selected;
+      if (selected) $('filter').firstElementChild.textContent = fmt(fromKey(selected), { weekday: 'long', day: 'numeric', month: 'long' });
+      $('events').innerHTML =
+        section('Free food', 'The listing says so.', sure.filter(e => !isWtf(e)))
+        + section("Where's the Food?", 'Free meals put on by the colleges, in a different place each time.', sure.filter(isWtf), true)
+        + section('Might have food', "Talks and seminars. The listing doesn't mention food, but these often have some.", shown.filter(e => e.probable_free_food))
+        || '<p>Nothing coming up.</p>';
+      const more = $('events').querySelector('details');
+      if (more) more.ontoggle = () => { moreOpen = more.open; };
     }
 
-    function registerActions(e) {
-      const href = safeUrl(e.registration_url || e.url);
-      let deadline = parseDeadline(e.registration_deadline);
-      // Organisers sometimes leave sales open past the event itself (one
-      // Eventbrite lecture has ticket sales ending a year after it), so
-      // never show a sign-up deadline later than the event's start.
-      const start = e.start_date_iso ? new Date(e.start_date_iso) : null;
-      if (deadline && start && !isNaN(start) && start < deadline.date) {
-        deadline = { date: start, dateOnly: false };
+    $('calendar').onclick = event => {
+      const button = event.target.closest('button');
+      if (!button) return;
+      const { step, day } = button.dataset;
+      if (step) month = new Date(month.getFullYear(), month.getMonth() + Number(step), 1);
+      else {
+        selected = day === selected ? null : day;
+        renderList();
       }
-      const now = new Date();
-      const closed = e.registration_status === 'sold_out' || (deadline && deadline.date < now);
-
-      if (closed) {
-        const label = e.registration_status === 'sold_out' ? 'Fully booked' : 'Booking closed';
-        return `<div class="actions"><a class="register closed" href="${href}" target="_blank" rel="noopener">${label}</a></div>`;
-      }
-
-      let deadlineText = '';
-      if (deadline) {
-        const opts = { weekday: 'short', day: 'numeric', month: 'short' };
-        if (deadline.date.getFullYear() !== now.getFullYear()) opts.year = 'numeric';
-        if (!deadline.dateOnly) Object.assign(opts, { hour: 'numeric', minute: '2-digit' });
-        const daysLeft = Math.ceil((deadline.date - now) / 86400000);
-        const left = daysLeft <= 1 ? 'closes within a day' : `${daysLeft} days left`;
-        deadlineText = `<span class="deadline${daysLeft <= 3 ? ' soon' : ''}">Sign up by ${deadline.date.toLocaleString(undefined, opts)} · ${left}</span>`;
-      }
-      const label = e.registration_url ? 'Register' : 'Register (see event page)';
-      return `<div class="actions"><a class="register" href="${href}" target="_blank" rel="noopener">${label} ↗</a>${deadlineText}</div>`;
-    }
-
-    function eventCard(e, tagClass, tagLabel) {
-      const reasons = e.probable_reasons && e.probable_reasons.length
-        ? `<div class="why">Why: ${esc(e.probable_reasons.join('; '))}</div>`
-        : '';
-      // Many "free" events cap numbers and turn away anyone who didn't
-      // sign up, so make that impossible to miss and link straight to the form.
-      const signupTag = e.registration_required
-        ? '<span class="tag signup">Sign-up required</span>'
-        : '';
-      const registerButton = e.registration_required ? registerActions(e) : '';
-      return `
-        <div class="event">
-          <span class="tag ${tagClass}">${tagLabel}</span>${signupTag}
-          <h3><a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
-          <div class="meta">${esc([e.group_name, e.start_date, e.location].filter(Boolean).join(' · '))}</div>
-          <div class="desc">${esc((e.description || '').slice(0, 200))}</div>
-          ${reasons}
-          ${registerButton}
-        </div>
-      `;
-    }
-
-    function renderList(containerId, list, tagClass, tagLabel, emptyText) {
-      const container = document.getElementById(containerId);
-      const filtered = selectedDate
-        ? list.filter(e => e.start_date_iso && e.start_date_iso.slice(0, 10) === selectedDate)
-        : list;
-
-      const cards = events => events.map(e => eventCard(e, tagClass, tagLabel)).join('');
-      // The weekly college meals would swamp the list, so fold them into one
-      // group. Picking a day already narrows it down, so show cards then.
-      const isWtf = e => e.source === 'lancaster.ac.uk/colleges';
-      const wtf = selectedDate ? [] : filtered.filter(isWtf);
-      const rest = selectedDate ? filtered : filtered.filter(e => !isWtf(e));
-      const group = wtf.length
-        ? `<details class="group"${wtfOpen ? ' open' : ''}>
-             <summary>Where's the Food? <span>${wtf.length} college meals · next: ${esc(wtf[0].start_date)}</span></summary>
-             ${cards(wtf)}
-           </details>`
-        : '';
-
-      container.innerHTML = filtered.length
-        ? group + cards(rest)
-        : `<p class="empty-state">${emptyText}</p>`;
-
-      const details = container.querySelector('details');
-      if (details) details.ontoggle = () => { wtfOpen = details.open; };
-    }
-
-    function renderEvents() {
-      const filterBar = document.getElementById('filter-bar');
-
-      if (selectedDate) {
-        filterBar.style.display = 'flex';
-        document.getElementById('filter-label').textContent =
-          `Showing events on ${new Date(selectedDate + 'T00:00:00').toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}`;
-      } else {
-        filterBar.style.display = 'none';
-      }
-
-      renderList('confirmed-events', confirmed, 'confirmed', 'Free food', 'No confirmed free food events right now.');
-      renderList('probable-events', probable, 'probable', 'Probably free food', 'No likely candidates right now.');
-    }
-
-    document.getElementById('clear-filter').onclick = () => {
-      selectedDate = null;
       renderCalendar();
-      renderEvents();
+      $('calendar').querySelector(step ? `[data-step="${step}"]` : `[data-day="${day}"]`).focus();
     };
+    $('filter').lastElementChild.onclick = () => { selected = null; renderCalendar(); renderList(); };
 
     fetch('data/results.json')
       .then(r => r.json())
       .then(data => {
-        document.getElementById('updated').textContent =
-          `Last checked: ${new Date(data.generated_at).toLocaleString()} — ${data.free_food_count} confirmed, ${data.probable_free_food_count} probable`;
-
-        // Soonest first, so a weekly series doesn't bury (or hide behind)
-        // other sources' events just because of scrape order.
-        // Anything that already started (long-running, or stale results kept
-        // for a broken source) goes after the upcoming events.
-        const today = dayKey(new Date());
-        const started = e => (e.start_date_iso || '9999').slice(0, 10) < today;
-        const byDate = [...data.events].sort((a, b) =>
-          started(a) - started(b) ||
-          (a.start_date_iso || '9999').localeCompare(b.start_date_iso || '9999'));
-        confirmed = byDate.filter(e => e.free_food);
-        probable = byDate.filter(e => e.probable_free_food);
+        events = data.events
+          .filter(e => e.free_food || e.probable_free_food)
+          .map(addTimes)
+          .filter(e => !e.end || e.end >= now)
+          .sort((a, b) => (a.start ?? Infinity) - (b.start ?? Infinity));
+        $('updated').textContent = `Last checked ${new Date(data.generated_at).toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' })}.`;
+        renderNext();
         renderCalendar();
-        renderEvents();
+        renderList();
       })
-      .catch(() => {
-        document.getElementById('updated').textContent = 'Could not load results.json yet — run the scraper first.';
+      .catch(error => {
+        console.error(error);
+        $('next').innerHTML = "<strong>The listings didn't load</strong><p>Try refreshing the page.</p>";
         renderCalendar();
       });
   </script>

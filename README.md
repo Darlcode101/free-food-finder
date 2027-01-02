@@ -27,7 +27,7 @@ yourself.
   Fraser House, a Lancaster coworking space, which links each upcoming event
   with its name, date and time in the address. (The pages themselves are an
   empty JavaScript app, and the API behind them disallows robots.) Only the
-  on-site speaker talks ("Fraser House Talks X ...") actually have food, not
+  on-site speaker talks ("Fraser House Talk(s) X ...") actually have food, not
   the pub meetups run by the same community, so only those talks are flagged,
   as probable. A talk named any other way is listed but not flagged.
 - [`scraper/meetup.py`](scraper/meetup.py) — pulls the GraphQL data embedded
@@ -68,11 +68,13 @@ yourself.
   sell out. Other booking sites fall back to any "Booking closes on ..."
   text on the university event page. The site never shows a deadline later
   than the event start (organisers sometimes leave sales open past it).
-- [`index.html`](index.html) — a static page that reads `data/results.json`:
-  a month calendar (days with events get a dot, click one to filter the
-  lists below to that day) plus separate "Confirmed" and "Probably has food"
-  sections. The college WTF meals are folded into one collapsible group.
-  Scraped text is escaped before display. Hosted via GitHub Pages, deployed from `main` / root.
+- [`index.html`](index.html) — a static page that reads `data/results.json`.
+  The next confirmed free food is the headline, then come dated lists
+  (college WTF meals, other free food, events that might have food) and a
+  month calendar; click a day to see only that day. Long WTF lists show the
+  next four and fold the rest. Events that have ended are hidden, and
+  scraped text is escaped. Hosted via GitHub Pages, deployed from `main` /
+  root.
 - [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml) — runs the
   pipeline every 6 hours and commits updated results, so the Pages site
   stays fresh without you running anything manually.
