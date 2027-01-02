@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:51:19.324098+00:00",
+  "generated_at": "2027-01-02T11:49:44.482331+00:00",
   "events": [
     {
       "source": "lusu.co.uk",
@@ -4105,7 +4105,7 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "Software Lancaster Meet Up The Waterwitch  ",
+      "title": "Software Lancaster Meet Up The Waterwitch",
       "description": "",
       "location": "",
       "start_date": "Thursday 07 January 2027, 6:00pm",
@@ -4135,7 +4135,7 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "Wild Workshop Planning With Purpose  ",
+      "title": "Wild Workshop Planning With Purpose",
       "description": "",
       "location": "",
       "start_date": "Wednesday 13 January 2027, 9:30am to 12:00pm",
@@ -4150,22 +4150,24 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "Fraser House Talk X Pete Stephenson What The Forecast Cant Tell You  ",
+      "title": "Fraser House Talk X Pete Stephenson What The Forecast Cant Tell You",
       "description": "",
-      "location": "",
+      "location": "Fraser House",
       "start_date": "Thursday 14 January 2027, 12:30pm to 1:00pm",
       "start_date_iso": "2027-01-14T12:30:00",
-      "event_type": "",
+      "event_type": "Talk",
       "is_paid": null,
       "url": "https://fraserhousehub.co.uk/fraserhouse/events/view/1415878314/fraser-house-talk-x-pete-stephenson-what-the-forecast-cant-tell-you---thurs-14th-jan-1230---1300",
       "free_food": false,
       "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
+      "probable_free_food": true,
+      "probable_reasons": [
+        "event type 'Talk' often includes refreshments"
+      ]
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "Software Lancaster Meet Up The Waterwitch  ",
+      "title": "Software Lancaster Meet Up The Waterwitch",
       "description": "",
       "location": "",
       "start_date": "Thursday 21 January 2027, 6:00pm to 9:00pm",
@@ -4180,7 +4182,7 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "From Research To Revenue A Commercialisation Workshop For Academics  ",
+      "title": "From Research To Revenue A Commercialisation Workshop For Academics",
       "description": "",
       "location": "",
       "start_date": "Friday 22 January 2027, 9:30am to 12:00pm",
@@ -4195,20 +4197,22 @@
     },
     {
       "source": "fraserhousehub.co.uk",
-      "title": "Fraser House Talk X Tom Whiley North Of England Startup Ecosystem  ",
+      "title": "Fraser House Talk X Tom Whiley North Of England Startup Ecosystem",
       "description": "",
-      "location": "",
+      "location": "Fraser House",
       "start_date": "Thursday 28 January 2027, 12:30pm to 1:00pm",
       "start_date_iso": "2027-01-28T12:30:00",
-      "event_type": "",
+      "event_type": "Talk",
       "is_paid": null,
       "url": "https://fraserhousehub.co.uk/fraserhouse/events/view/1415878312/fraser-house-talk-x-tom-whiley-north-of-england-startup-ecosystem---thurs-28th-jan-1230---1300",
       "free_food": false,
       "matched_phrases": [],
-      "probable_free_food": false,
-      "probable_reasons": []
+      "probable_free_food": true,
+      "probable_reasons": [
+        "event type 'Talk' often includes refreshments"
+      ]
     }
   ],
   "free_food_count": 27,
-  "probable_free_food_count": 8
+  "probable_free_food_count": 10
 }
